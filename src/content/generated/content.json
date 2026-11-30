@@ -1,0 +1,5982 @@
+{
+ "generatedAt": "2026-11-30T16:06:42.776Z",
+ "counts": {
+  "problems": 361,
+  "core": 163,
+  "topics": 22,
+  "weeks": 24
+ },
+ "topics": [
+  {
+   "id": "s4-1",
+   "sheet": 4,
+   "section": 1,
+   "title": "Arrays and Hashing",
+   "subtitle": null,
+   "weeks": [
+    1,
+    2
+   ],
+   "problemSlugs": [
+    "two-sum",
+    "contains-duplicate",
+    "valid-anagram",
+    "concatenation-of-array",
+    "longest-common-prefix",
+    "majority-element",
+    "isomorphic-strings",
+    "word-pattern",
+    "ransom-note",
+    "find-all-numbers-disappeared-in-an-array",
+    "merge-sorted-array",
+    "remove-duplicates-from-sorted-array",
+    "remove-element",
+    "move-zeroes",
+    "group-anagrams",
+    "top-k-frequent-elements",
+    "product-of-array-except-self",
+    "valid-sudoku",
+    "longest-consecutive-sequence",
+    "encode-and-decode-strings",
+    "maximum-subarray",
+    "maximum-sum-circular-subarray",
+    "maximum-product-subarray",
+    "sort-colors",
+    "rotate-array",
+    "majority-element-ii",
+    "insert-delete-getrandom-o1",
+    "next-permutation",
+    "first-missing-positive"
+   ],
+   "templateIds": [],
+   "notesMd": ""
+  },
+  {
+   "id": "s4-1-prefix-sums-and-matrix",
+   "sheet": 4,
+   "section": 1,
+   "title": "Prefix sums and matrix",
+   "subtitle": null,
+   "weeks": [
+    2
+   ],
+   "problemSlugs": [
+    "range-sum-query-immutable",
+    "find-pivot-index",
+    "subarray-sum-equals-k",
+    "contiguous-array",
+    "subarray-sums-divisible-by-k",
+    "range-sum-query-2d-immutable",
+    "rotate-image",
+    "spiral-matrix",
+    "set-matrix-zeroes",
+    "game-of-life"
+   ],
+   "templateIds": [
+    "3.3"
+   ],
+   "notesMd": "---"
+  },
+  {
+   "id": "s4-2",
+   "sheet": 4,
+   "section": 2,
+   "title": "Two Pointers",
+   "subtitle": null,
+   "weeks": [
+    3
+   ],
+   "problemSlugs": [
+    "valid-palindrome",
+    "valid-palindrome-ii",
+    "reverse-string",
+    "squares-of-a-sorted-array",
+    "is-subsequence",
+    "backspace-string-compare",
+    "two-sum-ii-input-array-is-sorted",
+    "3sum",
+    "3sum-closest",
+    "4sum",
+    "container-with-most-water",
+    "boats-to-save-people",
+    "interval-list-intersections",
+    "trapping-rain-water"
+   ],
+   "templateIds": [
+    "3.1"
+   ],
+   "notesMd": "---"
+  },
+  {
+   "id": "s4-3",
+   "sheet": 4,
+   "section": 3,
+   "title": "Sliding Window",
+   "subtitle": null,
+   "weeks": [
+    6
+   ],
+   "problemSlugs": [
+    "best-time-to-buy-and-sell-stock",
+    "maximum-average-subarray-i",
+    "contains-duplicate-ii",
+    "longest-substring-without-repeating-characters",
+    "longest-repeating-character-replacement",
+    "permutation-in-string",
+    "find-all-anagrams-in-a-string",
+    "minimum-size-subarray-sum",
+    "max-consecutive-ones-iii",
+    "fruit-into-baskets",
+    "maximum-points-you-can-obtain-from-cards",
+    "subarray-product-less-than-k",
+    "number-of-substrings-containing-all-three-characters",
+    "minimum-window-substring",
+    "sliding-window-maximum",
+    "subarrays-with-k-different-integers"
+   ],
+   "templateIds": [
+    "3.2",
+    "tk-deque-for-sliding-window-maximum"
+   ],
+   "notesMd": "---"
+  },
+  {
+   "id": "s4-4",
+   "sheet": 4,
+   "section": 4,
+   "title": "Stack",
+   "subtitle": null,
+   "weeks": [
+    4
+   ],
+   "problemSlugs": [
+    "valid-parentheses",
+    "implement-queue-using-stacks",
+    "implement-stack-using-queues",
+    "next-greater-element-i",
+    "min-stack",
+    "evaluate-reverse-polish-notation",
+    "generate-parentheses",
+    "daily-temperatures",
+    "car-fleet",
+    "next-greater-element-ii",
+    "online-stock-span",
+    "simplify-path",
+    "decode-string",
+    "asteroid-collision",
+    "remove-k-digits",
+    "basic-calculator-ii",
+    "sum-of-subarray-minimums",
+    "largest-rectangle-in-histogram",
+    "maximal-rectangle",
+    "basic-calculator"
+   ],
+   "templateIds": [
+    "3.6"
+   ],
+   "notesMd": "---"
+  },
+  {
+   "id": "s4-5",
+   "sheet": 4,
+   "section": 5,
+   "title": "Binary Search",
+   "subtitle": null,
+   "weeks": [
+    5
+   ],
+   "problemSlugs": [
+    "binary-search",
+    "search-insert-position",
+    "sqrtx",
+    "first-bad-version",
+    "guess-number-higher-or-lower",
+    "search-a-2d-matrix",
+    "koko-eating-bananas",
+    "find-minimum-in-rotated-sorted-array",
+    "search-in-rotated-sorted-array",
+    "search-in-rotated-sorted-array-ii",
+    "find-first-and-last-position-of-element-in-sorted-array",
+    "time-based-key-value-store",
+    "find-peak-element",
+    "peak-index-in-a-mountain-array",
+    "single-element-in-a-sorted-array",
+    "capacity-to-ship-packages-within-d-days",
+    "minimum-number-of-days-to-make-m-bouquets",
+    "split-array-largest-sum",
+    "median-of-two-sorted-arrays"
+   ],
+   "templateIds": [
+    "3.4",
+    "3.5"
+   ],
+   "notesMd": "---"
+  },
+  {
+   "id": "s4-6",
+   "sheet": 4,
+   "section": 6,
+   "title": "Linked List",
+   "subtitle": null,
+   "weeks": [
+    7
+   ],
+   "problemSlugs": [
+    "reverse-linked-list",
+    "merge-two-sorted-lists",
+    "linked-list-cycle",
+    "middle-of-the-linked-list",
+    "palindrome-linked-list",
+    "intersection-of-two-linked-lists",
+    "remove-linked-list-elements",
+    "remove-duplicates-from-sorted-list",
+    "reorder-list",
+    "remove-nth-node-from-end-of-list",
+    "copy-list-with-random-pointer",
+    "add-two-numbers",
+    "find-the-duplicate-number",
+    "linked-list-cycle-ii",
+    "reverse-linked-list-ii",
+    "swap-nodes-in-pairs",
+    "odd-even-linked-list",
+    "rotate-list",
+    "remove-duplicates-from-sorted-list-ii",
+    "sort-list",
+    "design-linked-list",
+    "lru-cache",
+    "merge-k-sorted-lists",
+    "reverse-nodes-in-k-group"
+   ],
+   "templateIds": [
+    "3.7",
+    "3.8"
+   ],
+   "notesMd": "---"
+  },
+  {
+   "id": "s5-1",
+   "sheet": 5,
+   "section": 1,
+   "title": "Recursion and Backtracking",
+   "subtitle": null,
+   "weeks": [
+    8
+   ],
+   "problemSlugs": [
+    "subsets",
+    "subsets-ii",
+    "permutations",
+    "permutations-ii",
+    "combinations",
+    "combination-sum",
+    "combination-sum-ii",
+    "combination-sum-iii",
+    "letter-combinations-of-a-phone-number",
+    "word-search",
+    "palindrome-partitioning",
+    "restore-ip-addresses",
+    "partition-to-k-equal-sum-subsets",
+    "maximum-length-of-a-concatenated-string-with-unique-characters",
+    "n-queens",
+    "n-queens-ii",
+    "sudoku-solver"
+   ],
+   "templateIds": [
+    "3.9"
+   ],
+   "notesMd": "**Warm-up first:** write recursive factorial, power(x, n), reverse a string, and print all binary strings of length n. Draw the recursion tree for each.\n\n\n---"
+  },
+  {
+   "id": "s5-2",
+   "sheet": 5,
+   "section": 2,
+   "title": "Binary Trees and BST",
+   "subtitle": null,
+   "weeks": [
+    9,
+    10
+   ],
+   "problemSlugs": [
+    "binary-tree-inorder-traversal",
+    "binary-tree-preorder-traversal",
+    "binary-tree-postorder-traversal",
+    "invert-binary-tree",
+    "maximum-depth-of-binary-tree",
+    "minimum-depth-of-binary-tree",
+    "diameter-of-binary-tree",
+    "balanced-binary-tree",
+    "same-tree",
+    "symmetric-tree",
+    "subtree-of-another-tree",
+    "path-sum",
+    "binary-tree-paths",
+    "convert-sorted-array-to-binary-search-tree",
+    "count-complete-tree-nodes",
+    "binary-tree-level-order-traversal",
+    "binary-tree-right-side-view",
+    "binary-tree-zigzag-level-order-traversal",
+    "maximum-width-of-binary-tree",
+    "count-good-nodes-in-binary-tree",
+    "validate-binary-search-tree",
+    "kth-smallest-element-in-a-bst",
+    "lowest-common-ancestor-of-a-binary-search-tree",
+    "lowest-common-ancestor-of-a-binary-tree",
+    "construct-binary-tree-from-preorder-and-inorder-traversal",
+    "construct-binary-tree-from-inorder-and-postorder-traversal",
+    "path-sum-ii",
+    "path-sum-iii",
+    "sum-root-to-leaf-numbers",
+    "flatten-binary-tree-to-linked-list",
+    "populating-next-right-pointers-in-each-node",
+    "all-nodes-distance-k-in-binary-tree",
+    "delete-node-in-a-bst",
+    "insert-into-a-binary-search-tree",
+    "binary-search-tree-iterator",
+    "binary-tree-maximum-path-sum",
+    "serialize-and-deserialize-binary-tree",
+    "vertical-order-traversal-of-a-binary-tree"
+   ],
+   "templateIds": [
+    "3.10",
+    "3.11"
+   ],
+   "notesMd": "**Warm-up:** write preorder, inorder, postorder **recursively and iteratively** (with an explicit stack), and level order.\n\n\n---"
+  },
+  {
+   "id": "s5-3",
+   "sheet": 5,
+   "section": 3,
+   "title": "Tries",
+   "subtitle": null,
+   "weeks": [
+    17
+   ],
+   "problemSlugs": [
+    "implement-trie-prefix-tree",
+    "design-add-and-search-words-data-structure",
+    "search-suggestions-system",
+    "replace-words",
+    "longest-word-in-dictionary",
+    "maximum-xor-of-two-numbers-in-an-array",
+    "word-search-ii"
+   ],
+   "templateIds": [
+    "tk-trie"
+   ],
+   "notesMd": "---"
+  },
+  {
+   "id": "s5-4",
+   "sheet": 5,
+   "section": 4,
+   "title": "Heap / Priority Queue",
+   "subtitle": null,
+   "weeks": [
+    11
+   ],
+   "problemSlugs": [
+    "kth-largest-element-in-a-stream",
+    "last-stone-weight",
+    "k-closest-points-to-origin",
+    "kth-largest-element-in-an-array",
+    "task-scheduler",
+    "design-twitter",
+    "top-k-frequent-words",
+    "sort-characters-by-frequency",
+    "reorganize-string",
+    "find-k-closest-elements",
+    "find-k-pairs-with-smallest-sums",
+    "kth-smallest-element-in-a-sorted-matrix",
+    "furthest-building-you-can-reach",
+    "single-threaded-cpu",
+    "find-median-from-data-stream",
+    "ipo"
+   ],
+   "templateIds": [
+    "tk-heap-priority-queue"
+   ],
+   "notesMd": "Use the `Heap` from file 02.\n\n\n---"
+  },
+  {
+   "id": "s5-5",
+   "sheet": 5,
+   "section": 5,
+   "title": "Graphs: BFS, DFS, Topological Sort, Union-Find",
+   "subtitle": null,
+   "weeks": [
+    12,
+    13
+   ],
+   "problemSlugs": [
+    "flood-fill",
+    "find-if-path-exists-in-graph",
+    "find-the-town-judge",
+    "number-of-islands",
+    "max-area-of-island",
+    "clone-graph",
+    "walls-and-gates",
+    "rotting-oranges",
+    "pacific-atlantic-water-flow",
+    "surrounded-regions",
+    "01-matrix",
+    "shortest-path-in-binary-matrix",
+    "number-of-enclaves",
+    "as-far-from-land-as-possible",
+    "number-of-provinces",
+    "keys-and-rooms",
+    "is-graph-bipartite",
+    "course-schedule",
+    "course-schedule-ii",
+    "find-eventual-safe-states",
+    "graph-valid-tree",
+    "number-of-connected-components-in-an-undirected-graph",
+    "redundant-connection",
+    "accounts-merge",
+    "evaluate-division",
+    "most-stones-removed-with-same-row-or-column",
+    "word-ladder",
+    "making-a-large-island",
+    "alien-dictionary"
+   ],
+   "templateIds": [
+    "3.12",
+    "3.13",
+    "3.14",
+    "tk-union-find-disjoint-set",
+    "tk-queue-o-1-amortized-dequeue"
+   ],
+   "notesMd": "**Warm-up:** build an adjacency list from an edge list; write recursive DFS, iterative DFS, BFS, and count connected components.\n\n\n---"
+  },
+  {
+   "id": "s5-6",
+   "sheet": 5,
+   "section": 6,
+   "title": "Advanced Graphs",
+   "subtitle": null,
+   "weeks": [
+    14
+   ],
+   "problemSlugs": [
+    "network-delay-time",
+    "min-cost-to-connect-all-points",
+    "cheapest-flights-within-k-stops",
+    "path-with-minimum-effort",
+    "path-with-maximum-probability",
+    "find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance",
+    "swim-in-rising-water",
+    "reconstruct-itinerary",
+    "critical-connections-in-a-network"
+   ],
+   "templateIds": [
+    "3.15"
+   ],
+   "notesMd": "**Algorithms to know by name and complexity:** BFS/DFS O(V+E) · Dijkstra O(E log V) · Bellman–Ford O(V·E) · Floyd–Warshall O(V³) · Prim/Kruskal O(E log V) · Topological sort O(V+E) · Union-Find ~O(α(n)).\n\n---"
+  },
+  {
+   "id": "s6-1",
+   "sheet": 6,
+   "section": 1,
+   "title": "1D Dynamic Programming",
+   "subtitle": null,
+   "weeks": [
+    15
+   ],
+   "problemSlugs": [
+    "fibonacci-number",
+    "n-th-tribonacci-number",
+    "climbing-stairs",
+    "min-cost-climbing-stairs",
+    "house-robber",
+    "house-robber-ii",
+    "delete-and-earn",
+    "longest-palindromic-substring",
+    "palindromic-substrings",
+    "decode-ways",
+    "coin-change",
+    "word-break",
+    "longest-increasing-subsequence",
+    "partition-equal-subset-sum",
+    "maximum-product-subarray",
+    "perfect-squares",
+    "combination-sum-iv",
+    "minimum-cost-for-tickets",
+    "number-of-longest-increasing-subsequence",
+    "largest-divisible-subset"
+   ],
+   "templateIds": [
+    "3.16"
+   ],
+   "notesMd": "---"
+  },
+  {
+   "id": "s6-2",
+   "sheet": 6,
+   "section": 2,
+   "title": "2D Dynamic Programming",
+   "subtitle": null,
+   "weeks": [
+    16
+   ],
+   "problemSlugs": [
+    "unique-paths",
+    "unique-paths-ii",
+    "minimum-path-sum",
+    "triangle",
+    "minimum-falling-path-sum",
+    "maximal-square",
+    "longest-common-subsequence",
+    "delete-operation-for-two-strings",
+    "longest-palindromic-subsequence",
+    "edit-distance",
+    "interleaving-string",
+    "best-time-to-buy-and-sell-stock-ii",
+    "best-time-to-buy-and-sell-stock-with-cooldown",
+    "coin-change-ii",
+    "target-sum",
+    "best-time-to-buy-and-sell-stock-iii",
+    "best-time-to-buy-and-sell-stock-iv",
+    "longest-increasing-path-in-a-matrix",
+    "distinct-subsequences",
+    "burst-balloons",
+    "regular-expression-matching",
+    "wildcard-matching",
+    "minimum-insertion-steps-to-make-a-string-palindrome",
+    "dungeon-game"
+   ],
+   "templateIds": [
+    "3.16"
+   ],
+   "notesMd": "**DP families to recognize:** Fibonacci-style · 0/1 knapsack · unbounded knapsack · LIS · LCS / string alignment · grid paths · interval DP · stock state machines · DP on trees (#124, #337 House Robber III) · bitmask DP (advanced).\n\n---"
+  },
+  {
+   "id": "s6-3",
+   "sheet": 6,
+   "section": 3,
+   "title": "Greedy",
+   "subtitle": null,
+   "weeks": [
+    18
+   ],
+   "problemSlugs": [
+    "assign-cookies",
+    "lemonade-change",
+    "can-place-flowers",
+    "jump-game",
+    "jump-game-ii",
+    "gas-station",
+    "hand-of-straights",
+    "merge-triplets-to-form-target-triplet",
+    "partition-labels",
+    "valid-parenthesis-string",
+    "minimum-number-of-arrows-to-burst-balloons",
+    "two-city-scheduling",
+    "candy"
+   ],
+   "templateIds": [],
+   "notesMd": "---"
+  },
+  {
+   "id": "s6-4",
+   "sheet": 6,
+   "section": 4,
+   "title": "Intervals",
+   "subtitle": null,
+   "weeks": [
+    14
+   ],
+   "problemSlugs": [
+    "meeting-rooms",
+    "merge-intervals",
+    "insert-interval",
+    "non-overlapping-intervals",
+    "meeting-rooms-ii",
+    "remove-covered-intervals",
+    "my-calendar-i",
+    "minimum-interval-to-include-each-query"
+   ],
+   "templateIds": [
+    "3.17"
+   ],
+   "notesMd": "---"
+  },
+  {
+   "id": "s6-5",
+   "sheet": 6,
+   "section": 5,
+   "title": "Math and Geometry",
+   "subtitle": null,
+   "weeks": [
+    19
+   ],
+   "problemSlugs": [
+    "palindrome-number",
+    "roman-to-integer",
+    "happy-number",
+    "plus-one",
+    "integer-to-roman",
+    "reverse-integer",
+    "powx-n",
+    "multiply-strings",
+    "detect-squares",
+    "count-primes",
+    "factorial-trailing-zeroes"
+   ],
+   "templateIds": [],
+   "notesMd": "Also know: GCD (Euclid), modular arithmetic `(a * b) % MOD`, nCr, sieve.\n\n---"
+  },
+  {
+   "id": "s6-6",
+   "sheet": 6,
+   "section": 6,
+   "title": "Bit Manipulation",
+   "subtitle": null,
+   "weeks": [
+    19
+   ],
+   "problemSlugs": [
+    "single-number",
+    "number-of-1-bits",
+    "counting-bits",
+    "reverse-bits",
+    "missing-number",
+    "power-of-two",
+    "hamming-distance",
+    "sum-of-two-integers",
+    "single-number-ii",
+    "single-number-iii"
+   ],
+   "templateIds": [
+    "3.18"
+   ],
+   "notesMd": "---"
+  },
+  {
+   "id": "s6-7",
+   "sheet": 6,
+   "section": 7,
+   "title": "Strings",
+   "subtitle": null,
+   "weeks": [
+    20
+   ],
+   "problemSlugs": [
+    "find-the-index-of-the-first-occurrence-in-a-string",
+    "repeated-substring-pattern",
+    "reverse-words-in-a-string",
+    "string-compression",
+    "string-to-integer-atoi",
+    "zigzag-conversion",
+    "count-and-say",
+    "shortest-palindrome"
+   ],
+   "templateIds": [],
+   "notesMd": "Know by name: KMP (O(n+m)), Rabin–Karp (rolling hash), Z-algorithm (advanced).\n\n---"
+  },
+  {
+   "id": "s6-8",
+   "sheet": 6,
+   "section": 8,
+   "title": "Design Problems",
+   "subtitle": "very common in iOS interviews",
+   "weeks": [
+    22
+   ],
+   "problemSlugs": [
+    "design-hashset",
+    "design-hashmap",
+    "number-of-recent-calls",
+    "logger-rate-limiter",
+    "design-circular-queue",
+    "design-circular-deque",
+    "design-browser-history",
+    "design-authentication-manager",
+    "design-hit-counter",
+    "design-underground-system",
+    "peeking-iterator",
+    "flatten-nested-list-iterator",
+    "lru-cache",
+    "lfu-cache"
+   ],
+   "templateIds": [],
+   "notesMd": "**Swift-specific design tasks often asked in iOS rounds (no LeetCode link; write them yourself):**\n- Thread-safe LRU cache (actor or lock)\n- Debouncer and throttler\n- Image cache with memory limit (`NSCache`-like)\n- Rate limiter (token bucket)\n- An event bus / observer system with weak subscribers\n\n---"
+  },
+  {
+   "id": "s6-9",
+   "sheet": 6,
+   "section": 9,
+   "title": "Advanced / Optional",
+   "subtitle": null,
+   "weeks": [],
+   "problemSlugs": [
+    "range-sum-query-mutable",
+    "count-of-smaller-numbers-after-self",
+    "reverse-pairs",
+    "the-skyline-problem",
+    "house-robber-iii",
+    "shortest-path-visiting-all-nodes",
+    "maximum-profit-in-job-scheduling"
+   ],
+   "templateIds": [],
+   "notesMd": "---"
+  }
+ ],
+ "problems": [
+  {
+   "slug": "two-sum",
+   "number": 1,
+   "title": "Two Sum",
+   "url": "https://leetcode.com/problems/two-sum/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Map value → index; look up target - x",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "contains-duplicate",
+   "number": 217,
+   "title": "Contains Duplicate",
+   "url": "https://leetcode.com/problems/contains-duplicate/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Set",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "valid-anagram",
+   "number": 242,
+   "title": "Valid Anagram",
+   "url": "https://leetcode.com/problems/valid-anagram/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Count 26 letters",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "concatenation-of-array",
+   "number": 1929,
+   "title": "Concatenation of Array",
+   "url": "https://leetcode.com/problems/concatenation-of-array/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Warm-up",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "longest-common-prefix",
+   "number": 14,
+   "title": "Longest Common Prefix",
+   "url": "https://leetcode.com/problems/longest-common-prefix/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Compare column by column",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "majority-element",
+   "number": 169,
+   "title": "Majority Element",
+   "url": "https://leetcode.com/problems/majority-element/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Boyer–Moore voting",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "isomorphic-strings",
+   "number": 205,
+   "title": "Isomorphic Strings",
+   "url": "https://leetcode.com/problems/isomorphic-strings/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Two maps (both directions)",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "word-pattern",
+   "number": 290,
+   "title": "Word Pattern",
+   "url": "https://leetcode.com/problems/word-pattern/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Same as above with words",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "ransom-note",
+   "number": 383,
+   "title": "Ransom Note",
+   "url": "https://leetcode.com/problems/ransom-note/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Letter counts",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "find-all-numbers-disappeared-in-an-array",
+   "number": 448,
+   "title": "Find All Numbers Disappeared in an Array",
+   "url": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Mark index abs(x)-1 negative",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "merge-sorted-array",
+   "number": 88,
+   "title": "Merge Sorted Array",
+   "url": "https://leetcode.com/problems/merge-sorted-array/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Fill from the back",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "remove-duplicates-from-sorted-array",
+   "number": 26,
+   "title": "Remove Duplicates from Sorted Array",
+   "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Write pointer",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "remove-element",
+   "number": 27,
+   "title": "Remove Element",
+   "url": "https://leetcode.com/problems/remove-element/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Write pointer",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "move-zeroes",
+   "number": 283,
+   "title": "Move Zeroes",
+   "url": "https://leetcode.com/problems/move-zeroes/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Write pointer, then fill zeros",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "group-anagrams",
+   "number": 49,
+   "title": "Group Anagrams",
+   "url": "https://leetcode.com/problems/group-anagrams/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Key = sorted word or 26-count signature",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "top-k-frequent-elements",
+   "number": 347,
+   "title": "Top K Frequent Elements",
+   "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Bucket sort by frequency (O(n))",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "product-of-array-except-self",
+   "number": 238,
+   "title": "Product of Array Except Self",
+   "url": "https://leetcode.com/problems/product-of-array-except-self/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Prefix products × suffix products",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "valid-sudoku",
+   "number": 36,
+   "title": "Valid Sudoku",
+   "url": "https://leetcode.com/problems/valid-sudoku/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Sets for rows, cols, boxes (r/3*3 + c/3)",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "longest-consecutive-sequence",
+   "number": 128,
+   "title": "Longest Consecutive Sequence",
+   "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Only start counting when x-1 isn't in the set",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "encode-and-decode-strings",
+   "number": 271,
+   "title": "Encode and Decode Strings",
+   "url": "https://leetcode.com/problems/encode-and-decode-strings/",
+   "difficulty": "M",
+   "core": true,
+   "premium": true,
+   "hint": "Length + # + string",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "maximum-subarray",
+   "number": 53,
+   "title": "Maximum Subarray",
+   "url": "https://leetcode.com/problems/maximum-subarray/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Kadane: cur = max(x, cur + x)",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "maximum-sum-circular-subarray",
+   "number": 918,
+   "title": "Maximum Sum Circular Subarray",
+   "url": "https://leetcode.com/problems/maximum-sum-circular-subarray/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "max(Kadane, total − min subarray)",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "maximum-product-subarray",
+   "number": 152,
+   "title": "Maximum Product Subarray",
+   "url": "https://leetcode.com/problems/maximum-product-subarray/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Track max and min (negatives flip)",
+   "topicIds": [
+    "s4-1",
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "sort-colors",
+   "number": 75,
+   "title": "Sort Colors",
+   "url": "https://leetcode.com/problems/sort-colors/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Dutch national flag (3 pointers)",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "rotate-array",
+   "number": 189,
+   "title": "Rotate Array",
+   "url": "https://leetcode.com/problems/rotate-array/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Reverse all, reverse parts",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "majority-element-ii",
+   "number": 229,
+   "title": "Majority Element II",
+   "url": "https://leetcode.com/problems/majority-element-ii/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Voting with 2 candidates",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "insert-delete-getrandom-o1",
+   "number": 380,
+   "title": "Insert Delete GetRandom O(1)",
+   "url": "https://leetcode.com/problems/insert-delete-getrandom-o1/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Array + map; swap with last to delete",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "next-permutation",
+   "number": 31,
+   "title": "Next Permutation",
+   "url": "https://leetcode.com/problems/next-permutation/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Find dip from the right, swap, reverse suffix",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "first-missing-positive",
+   "number": 41,
+   "title": "First Missing Positive",
+   "url": "https://leetcode.com/problems/first-missing-positive/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "Place each x at index x−1 (cyclic sort)",
+   "topicIds": [
+    "s4-1"
+   ]
+  },
+  {
+   "slug": "range-sum-query-immutable",
+   "number": 303,
+   "title": "Range Sum Query – Immutable",
+   "url": "https://leetcode.com/problems/range-sum-query-immutable/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Prefix array of size n+1",
+   "topicIds": [
+    "s4-1-prefix-sums-and-matrix"
+   ]
+  },
+  {
+   "slug": "find-pivot-index",
+   "number": 724,
+   "title": "Find Pivot Index",
+   "url": "https://leetcode.com/problems/find-pivot-index/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Left sum vs. total − left − x",
+   "topicIds": [
+    "s4-1-prefix-sums-and-matrix"
+   ]
+  },
+  {
+   "slug": "subarray-sum-equals-k",
+   "number": 560,
+   "title": "Subarray Sum Equals K",
+   "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Prefix sum + count map, seed [0: 1]",
+   "topicIds": [
+    "s4-1-prefix-sums-and-matrix"
+   ]
+  },
+  {
+   "slug": "contiguous-array",
+   "number": 525,
+   "title": "Contiguous Array",
+   "url": "https://leetcode.com/problems/contiguous-array/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Treat 0 as −1; first index of each prefix",
+   "topicIds": [
+    "s4-1-prefix-sums-and-matrix"
+   ]
+  },
+  {
+   "slug": "subarray-sums-divisible-by-k",
+   "number": 974,
+   "title": "Subarray Sums Divisible by K",
+   "url": "https://leetcode.com/problems/subarray-sums-divisible-by-k/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Count prefix mod k (fix negative mod)",
+   "topicIds": [
+    "s4-1-prefix-sums-and-matrix"
+   ]
+  },
+  {
+   "slug": "range-sum-query-2d-immutable",
+   "number": 304,
+   "title": "Range Sum Query 2D – Immutable",
+   "url": "https://leetcode.com/problems/range-sum-query-2d-immutable/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "2D prefix, inclusion–exclusion",
+   "topicIds": [
+    "s4-1-prefix-sums-and-matrix"
+   ]
+  },
+  {
+   "slug": "rotate-image",
+   "number": 48,
+   "title": "Rotate Image",
+   "url": "https://leetcode.com/problems/rotate-image/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Transpose, then reverse rows",
+   "topicIds": [
+    "s4-1-prefix-sums-and-matrix"
+   ]
+  },
+  {
+   "slug": "spiral-matrix",
+   "number": 54,
+   "title": "Spiral Matrix",
+   "url": "https://leetcode.com/problems/spiral-matrix/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Four boundaries shrinking",
+   "topicIds": [
+    "s4-1-prefix-sums-and-matrix"
+   ]
+  },
+  {
+   "slug": "set-matrix-zeroes",
+   "number": 73,
+   "title": "Set Matrix Zeroes",
+   "url": "https://leetcode.com/problems/set-matrix-zeroes/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Use first row/col as markers",
+   "topicIds": [
+    "s4-1-prefix-sums-and-matrix"
+   ]
+  },
+  {
+   "slug": "game-of-life",
+   "number": 289,
+   "title": "Game of Life",
+   "url": "https://leetcode.com/problems/game-of-life/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Encode old/new state in the same cell",
+   "topicIds": [
+    "s4-1-prefix-sums-and-matrix"
+   ]
+  },
+  {
+   "slug": "valid-palindrome",
+   "number": 125,
+   "title": "Valid Palindrome",
+   "url": "https://leetcode.com/problems/valid-palindrome/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Skip non-alphanumerics from both ends",
+   "topicIds": [
+    "s4-2"
+   ]
+  },
+  {
+   "slug": "valid-palindrome-ii",
+   "number": 680,
+   "title": "Valid Palindrome II",
+   "url": "https://leetcode.com/problems/valid-palindrome-ii/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "On mismatch, try skipping left or right",
+   "topicIds": [
+    "s4-2"
+   ]
+  },
+  {
+   "slug": "reverse-string",
+   "number": 344,
+   "title": "Reverse String",
+   "url": "https://leetcode.com/problems/reverse-string/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Swap ends",
+   "topicIds": [
+    "s4-2"
+   ]
+  },
+  {
+   "slug": "squares-of-a-sorted-array",
+   "number": 977,
+   "title": "Squares of a Sorted Array",
+   "url": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Larger absolute value from either end",
+   "topicIds": [
+    "s4-2"
+   ]
+  },
+  {
+   "slug": "is-subsequence",
+   "number": 392,
+   "title": "Is Subsequence",
+   "url": "https://leetcode.com/problems/is-subsequence/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Advance pointer in s on match",
+   "topicIds": [
+    "s4-2"
+   ]
+  },
+  {
+   "slug": "backspace-string-compare",
+   "number": 844,
+   "title": "Backspace String Compare",
+   "url": "https://leetcode.com/problems/backspace-string-compare/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Walk from the end counting skips",
+   "topicIds": [
+    "s4-2"
+   ]
+  },
+  {
+   "slug": "two-sum-ii-input-array-is-sorted",
+   "number": 167,
+   "title": "Two Sum II – Input Array Is Sorted",
+   "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Opposite pointers",
+   "topicIds": [
+    "s4-2"
+   ]
+  },
+  {
+   "slug": "3sum",
+   "number": 15,
+   "title": "3Sum",
+   "url": "https://leetcode.com/problems/3sum/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Sort; fix one; two-sum on the rest; skip duplicates",
+   "topicIds": [
+    "s4-2"
+   ]
+  },
+  {
+   "slug": "3sum-closest",
+   "number": 16,
+   "title": "3Sum Closest",
+   "url": "https://leetcode.com/problems/3sum-closest/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Same as 3Sum, track closest",
+   "topicIds": [
+    "s4-2"
+   ]
+  },
+  {
+   "slug": "4sum",
+   "number": 18,
+   "title": "4Sum",
+   "url": "https://leetcode.com/problems/4sum/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Two fixed + two pointers",
+   "topicIds": [
+    "s4-2"
+   ]
+  },
+  {
+   "slug": "container-with-most-water",
+   "number": 11,
+   "title": "Container With Most Water",
+   "url": "https://leetcode.com/problems/container-with-most-water/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Move the shorter wall",
+   "topicIds": [
+    "s4-2"
+   ]
+  },
+  {
+   "slug": "boats-to-save-people",
+   "number": 881,
+   "title": "Boats to Save People",
+   "url": "https://leetcode.com/problems/boats-to-save-people/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Sort; pair heaviest with lightest",
+   "topicIds": [
+    "s4-2"
+   ]
+  },
+  {
+   "slug": "interval-list-intersections",
+   "number": 986,
+   "title": "Interval List Intersections",
+   "url": "https://leetcode.com/problems/interval-list-intersections/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Advance the interval that ends first",
+   "topicIds": [
+    "s4-2"
+   ]
+  },
+  {
+   "slug": "trapping-rain-water",
+   "number": 42,
+   "title": "Trapping Rain Water",
+   "url": "https://leetcode.com/problems/trapping-rain-water/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "Two pointers with leftMax/rightMax",
+   "topicIds": [
+    "s4-2"
+   ]
+  },
+  {
+   "slug": "best-time-to-buy-and-sell-stock",
+   "number": 121,
+   "title": "Best Time to Buy and Sell Stock",
+   "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Track min price so far",
+   "topicIds": [
+    "s4-3"
+   ]
+  },
+  {
+   "slug": "maximum-average-subarray-i",
+   "number": 643,
+   "title": "Maximum Average Subarray I",
+   "url": "https://leetcode.com/problems/maximum-average-subarray-i/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Fixed window",
+   "topicIds": [
+    "s4-3"
+   ]
+  },
+  {
+   "slug": "contains-duplicate-ii",
+   "number": 219,
+   "title": "Contains Duplicate II",
+   "url": "https://leetcode.com/problems/contains-duplicate-ii/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Set of last k elements",
+   "topicIds": [
+    "s4-3"
+   ]
+  },
+  {
+   "slug": "longest-substring-without-repeating-characters",
+   "number": 3,
+   "title": "Longest Substring Without Repeating Characters",
+   "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Shrink while duplicate exists",
+   "topicIds": [
+    "s4-3"
+   ]
+  },
+  {
+   "slug": "longest-repeating-character-replacement",
+   "number": 424,
+   "title": "Longest Repeating Character Replacement",
+   "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Valid while len − maxFreq ≤ k",
+   "topicIds": [
+    "s4-3"
+   ]
+  },
+  {
+   "slug": "permutation-in-string",
+   "number": 567,
+   "title": "Permutation in String",
+   "url": "https://leetcode.com/problems/permutation-in-string/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Fixed window, compare 26 counts",
+   "topicIds": [
+    "s4-3"
+   ]
+  },
+  {
+   "slug": "find-all-anagrams-in-a-string",
+   "number": 438,
+   "title": "Find All Anagrams in a String",
+   "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Same as 567, collect indices",
+   "topicIds": [
+    "s4-3"
+   ]
+  },
+  {
+   "slug": "minimum-size-subarray-sum",
+   "number": 209,
+   "title": "Minimum Size Subarray Sum",
+   "url": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Shrink while sum ≥ target",
+   "topicIds": [
+    "s4-3"
+   ]
+  },
+  {
+   "slug": "max-consecutive-ones-iii",
+   "number": 1004,
+   "title": "Max Consecutive Ones III",
+   "url": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "At most k zeros in window",
+   "topicIds": [
+    "s4-3"
+   ]
+  },
+  {
+   "slug": "fruit-into-baskets",
+   "number": 904,
+   "title": "Fruit Into Baskets",
+   "url": "https://leetcode.com/problems/fruit-into-baskets/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "At most 2 distinct",
+   "topicIds": [
+    "s4-3"
+   ]
+  },
+  {
+   "slug": "maximum-points-you-can-obtain-from-cards",
+   "number": 1423,
+   "title": "Maximum Points You Can Obtain from Cards",
+   "url": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Minimize middle window of n−k",
+   "topicIds": [
+    "s4-3"
+   ]
+  },
+  {
+   "slug": "subarray-product-less-than-k",
+   "number": 713,
+   "title": "Subarray Product Less Than K",
+   "url": "https://leetcode.com/problems/subarray-product-less-than-k/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Count right − left + 1 each step",
+   "topicIds": [
+    "s4-3"
+   ]
+  },
+  {
+   "slug": "number-of-substrings-containing-all-three-characters",
+   "number": 1358,
+   "title": "Number of Substrings Containing All Three Characters",
+   "url": "https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Count valid starts",
+   "topicIds": [
+    "s4-3"
+   ]
+  },
+  {
+   "slug": "minimum-window-substring",
+   "number": 76,
+   "title": "Minimum Window Substring",
+   "url": "https://leetcode.com/problems/minimum-window-substring/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "have/need counters",
+   "topicIds": [
+    "s4-3"
+   ]
+  },
+  {
+   "slug": "sliding-window-maximum",
+   "number": 239,
+   "title": "Sliding Window Maximum",
+   "url": "https://leetcode.com/problems/sliding-window-maximum/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "Monotonic decreasing deque of indices",
+   "topicIds": [
+    "s4-3"
+   ]
+  },
+  {
+   "slug": "subarrays-with-k-different-integers",
+   "number": 992,
+   "title": "Subarrays with K Different Integers",
+   "url": "https://leetcode.com/problems/subarrays-with-k-different-integers/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "atMost(k) − atMost(k−1)",
+   "topicIds": [
+    "s4-3"
+   ]
+  },
+  {
+   "slug": "valid-parentheses",
+   "number": 20,
+   "title": "Valid Parentheses",
+   "url": "https://leetcode.com/problems/valid-parentheses/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Map closing → opening",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "implement-queue-using-stacks",
+   "number": 232,
+   "title": "Implement Queue using Stacks",
+   "url": "https://leetcode.com/problems/implement-queue-using-stacks/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "In-stack and out-stack (amortized O(1))",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "implement-stack-using-queues",
+   "number": 225,
+   "title": "Implement Stack using Queues",
+   "url": "https://leetcode.com/problems/implement-stack-using-queues/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Rotate after push",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "next-greater-element-i",
+   "number": 496,
+   "title": "Next Greater Element I",
+   "url": "https://leetcode.com/problems/next-greater-element-i/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Monotonic stack + map",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "min-stack",
+   "number": 155,
+   "title": "Min Stack",
+   "url": "https://leetcode.com/problems/min-stack/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Store (value, minSoFar)",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "evaluate-reverse-polish-notation",
+   "number": 150,
+   "title": "Evaluate Reverse Polish Notation",
+   "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Pop 2, push result (order matters for − and /)",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "generate-parentheses",
+   "number": 22,
+   "title": "Generate Parentheses",
+   "url": "https://leetcode.com/problems/generate-parentheses/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Backtrack with open/close counts",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "daily-temperatures",
+   "number": 739,
+   "title": "Daily Temperatures",
+   "url": "https://leetcode.com/problems/daily-temperatures/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Decreasing stack of indices",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "car-fleet",
+   "number": 853,
+   "title": "Car Fleet",
+   "url": "https://leetcode.com/problems/car-fleet/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Sort by position desc; compare arrival times",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "next-greater-element-ii",
+   "number": 503,
+   "title": "Next Greater Element II",
+   "url": "https://leetcode.com/problems/next-greater-element-ii/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Loop 2n with i % n",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "online-stock-span",
+   "number": 901,
+   "title": "Online Stock Span",
+   "url": "https://leetcode.com/problems/online-stock-span/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Stack of (price, span)",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "simplify-path",
+   "number": 71,
+   "title": "Simplify Path",
+   "url": "https://leetcode.com/problems/simplify-path/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Split by /, handle ..",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "decode-string",
+   "number": 394,
+   "title": "Decode String",
+   "url": "https://leetcode.com/problems/decode-string/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Stack of (string so far, repeat count)",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "asteroid-collision",
+   "number": 735,
+   "title": "Asteroid Collision",
+   "url": "https://leetcode.com/problems/asteroid-collision/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Collide only when top > 0 and new < 0",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "remove-k-digits",
+   "number": 402,
+   "title": "Remove K Digits",
+   "url": "https://leetcode.com/problems/remove-k-digits/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Increasing stack; pop while bigger",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "basic-calculator-ii",
+   "number": 227,
+   "title": "Basic Calculator II",
+   "url": "https://leetcode.com/problems/basic-calculator-ii/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Push ± numbers; apply × ÷ immediately",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "sum-of-subarray-minimums",
+   "number": 907,
+   "title": "Sum of Subarray Minimums",
+   "url": "https://leetcode.com/problems/sum-of-subarray-minimums/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Previous/next smaller → contribution",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "largest-rectangle-in-histogram",
+   "number": 84,
+   "title": "Largest Rectangle in Histogram",
+   "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "Increasing stack; compute width on pop",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "maximal-rectangle",
+   "number": 85,
+   "title": "Maximal Rectangle",
+   "url": "https://leetcode.com/problems/maximal-rectangle/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "Histogram per row",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "basic-calculator",
+   "number": 224,
+   "title": "Basic Calculator",
+   "url": "https://leetcode.com/problems/basic-calculator/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "Stack of (result, sign) at each (",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "slug": "binary-search",
+   "number": 704,
+   "title": "Binary Search",
+   "url": "https://leetcode.com/problems/binary-search/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Write it bug-free, 3 times",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "slug": "search-insert-position",
+   "number": 35,
+   "title": "Search Insert Position",
+   "url": "https://leetcode.com/problems/search-insert-position/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Lower bound",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "slug": "sqrtx",
+   "number": 69,
+   "title": "Sqrt(x)",
+   "url": "https://leetcode.com/problems/sqrtx/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Largest m with m·m ≤ x",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "slug": "first-bad-version",
+   "number": 278,
+   "title": "First Bad Version",
+   "url": "https://leetcode.com/problems/first-bad-version/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "First true",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "slug": "guess-number-higher-or-lower",
+   "number": 374,
+   "title": "Guess Number Higher or Lower",
+   "url": "https://leetcode.com/problems/guess-number-higher-or-lower/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Classic",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "slug": "search-a-2d-matrix",
+   "number": 74,
+   "title": "Search a 2D Matrix",
+   "url": "https://leetcode.com/problems/search-a-2d-matrix/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Treat as 1D: mid / cols, mid % cols",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "slug": "koko-eating-bananas",
+   "number": 875,
+   "title": "Koko Eating Bananas",
+   "url": "https://leetcode.com/problems/koko-eating-bananas/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Search on speed; hours = Σ ceil(p/k)",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "slug": "find-minimum-in-rotated-sorted-array",
+   "number": 153,
+   "title": "Find Minimum in Rotated Sorted Array",
+   "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Compare mid with right end",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "slug": "search-in-rotated-sorted-array",
+   "number": 33,
+   "title": "Search in Rotated Sorted Array",
+   "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "One half is always sorted",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "slug": "search-in-rotated-sorted-array-ii",
+   "number": 81,
+   "title": "Search in Rotated Sorted Array II",
+   "url": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Duplicates: shrink both ends when equal",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "slug": "find-first-and-last-position-of-element-in-sorted-array",
+   "number": 34,
+   "title": "Find First and Last Position of Element in Sorted Array",
+   "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Lower bound twice",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "slug": "time-based-key-value-store",
+   "number": 981,
+   "title": "Time Based Key-Value Store",
+   "url": "https://leetcode.com/problems/time-based-key-value-store/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Map key → sorted [(time, value)]; upper bound",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "slug": "find-peak-element",
+   "number": 162,
+   "title": "Find Peak Element",
+   "url": "https://leetcode.com/problems/find-peak-element/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Move toward the bigger neighbor",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "slug": "peak-index-in-a-mountain-array",
+   "number": 852,
+   "title": "Peak Index in a Mountain Array",
+   "url": "https://leetcode.com/problems/peak-index-in-a-mountain-array/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Same idea",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "slug": "single-element-in-a-sorted-array",
+   "number": 540,
+   "title": "Single Element in a Sorted Array",
+   "url": "https://leetcode.com/problems/single-element-in-a-sorted-array/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Pair parity of mid",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "slug": "capacity-to-ship-packages-within-d-days",
+   "number": 1011,
+   "title": "Capacity To Ship Packages Within D Days",
+   "url": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Search on capacity",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "slug": "minimum-number-of-days-to-make-m-bouquets",
+   "number": 1482,
+   "title": "Minimum Number of Days to Make m Bouquets",
+   "url": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Search on day",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "slug": "split-array-largest-sum",
+   "number": 410,
+   "title": "Split Array Largest Sum",
+   "url": "https://leetcode.com/problems/split-array-largest-sum/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "Search on max sum; greedy split count",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "slug": "median-of-two-sorted-arrays",
+   "number": 4,
+   "title": "Median of Two Sorted Arrays",
+   "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "Binary search the partition of the smaller array",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "slug": "reverse-linked-list",
+   "number": 206,
+   "title": "Reverse Linked List",
+   "url": "https://leetcode.com/problems/reverse-linked-list/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Iterative + recursive, both",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "merge-two-sorted-lists",
+   "number": 21,
+   "title": "Merge Two Sorted Lists",
+   "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Dummy head",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "linked-list-cycle",
+   "number": 141,
+   "title": "Linked List Cycle",
+   "url": "https://leetcode.com/problems/linked-list-cycle/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Fast/slow",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "middle-of-the-linked-list",
+   "number": 876,
+   "title": "Middle of the Linked List",
+   "url": "https://leetcode.com/problems/middle-of-the-linked-list/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Fast/slow",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "palindrome-linked-list",
+   "number": 234,
+   "title": "Palindrome Linked List",
+   "url": "https://leetcode.com/problems/palindrome-linked-list/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Middle → reverse second half → compare",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "intersection-of-two-linked-lists",
+   "number": 160,
+   "title": "Intersection of Two Linked Lists",
+   "url": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Switch heads at the end",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "remove-linked-list-elements",
+   "number": 203,
+   "title": "Remove Linked List Elements",
+   "url": "https://leetcode.com/problems/remove-linked-list-elements/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Dummy head",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "remove-duplicates-from-sorted-list",
+   "number": 83,
+   "title": "Remove Duplicates from Sorted List",
+   "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Skip equal next",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "reorder-list",
+   "number": 143,
+   "title": "Reorder List",
+   "url": "https://leetcode.com/problems/reorder-list/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Middle → reverse → merge alternately",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "remove-nth-node-from-end-of-list",
+   "number": 19,
+   "title": "Remove Nth Node From End of List",
+   "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Gap of n between two pointers",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "copy-list-with-random-pointer",
+   "number": 138,
+   "title": "Copy List with Random Pointer",
+   "url": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Map old → new (ObjectIdentifier)",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "add-two-numbers",
+   "number": 2,
+   "title": "Add Two Numbers",
+   "url": "https://leetcode.com/problems/add-two-numbers/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Carry; loop while either list or carry",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "find-the-duplicate-number",
+   "number": 287,
+   "title": "Find the Duplicate Number",
+   "url": "https://leetcode.com/problems/find-the-duplicate-number/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Floyd cycle on index → value",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "linked-list-cycle-ii",
+   "number": 142,
+   "title": "Linked List Cycle II",
+   "url": "https://leetcode.com/problems/linked-list-cycle-ii/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "After meeting, restart one pointer at head",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "reverse-linked-list-ii",
+   "number": 92,
+   "title": "Reverse Linked List II",
+   "url": "https://leetcode.com/problems/reverse-linked-list-ii/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Reverse sublist with dummy",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "swap-nodes-in-pairs",
+   "number": 24,
+   "title": "Swap Nodes in Pairs",
+   "url": "https://leetcode.com/problems/swap-nodes-in-pairs/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Dummy + careful rewiring",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "odd-even-linked-list",
+   "number": 328,
+   "title": "Odd Even Linked List",
+   "url": "https://leetcode.com/problems/odd-even-linked-list/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Two chains, join",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "rotate-list",
+   "number": 61,
+   "title": "Rotate List",
+   "url": "https://leetcode.com/problems/rotate-list/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Make a ring, cut at n − k % n",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "remove-duplicates-from-sorted-list-ii",
+   "number": 82,
+   "title": "Remove Duplicates from Sorted List II",
+   "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Skip whole duplicate runs",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "sort-list",
+   "number": 148,
+   "title": "Sort List",
+   "url": "https://leetcode.com/problems/sort-list/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Merge sort on lists",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "design-linked-list",
+   "number": 707,
+   "title": "Design Linked List",
+   "url": "https://leetcode.com/problems/design-linked-list/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Implement fully once",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "lru-cache",
+   "number": 146,
+   "title": "LRU Cache",
+   "url": "https://leetcode.com/problems/lru-cache/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Hash map + doubly linked list (asked very often in iOS interviews)",
+   "topicIds": [
+    "s4-6",
+    "s6-8"
+   ]
+  },
+  {
+   "slug": "merge-k-sorted-lists",
+   "number": 23,
+   "title": "Merge k Sorted Lists",
+   "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "Heap or divide and conquer",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "reverse-nodes-in-k-group",
+   "number": 25,
+   "title": "Reverse Nodes in k-Group",
+   "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "Check k nodes exist, reverse, reconnect",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "slug": "subsets",
+   "number": 78,
+   "title": "Subsets",
+   "url": "https://leetcode.com/problems/subsets/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Include / exclude each element",
+   "topicIds": [
+    "s5-1"
+   ]
+  },
+  {
+   "slug": "subsets-ii",
+   "number": 90,
+   "title": "Subsets II",
+   "url": "https://leetcode.com/problems/subsets-ii/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Sort; skip nums[i] == nums[i-1] when i > start",
+   "topicIds": [
+    "s5-1"
+   ]
+  },
+  {
+   "slug": "permutations",
+   "number": 46,
+   "title": "Permutations",
+   "url": "https://leetcode.com/problems/permutations/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "used array",
+   "topicIds": [
+    "s5-1"
+   ]
+  },
+  {
+   "slug": "permutations-ii",
+   "number": 47,
+   "title": "Permutations II",
+   "url": "https://leetcode.com/problems/permutations-ii/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Sort + skip if previous duplicate is unused",
+   "topicIds": [
+    "s5-1"
+   ]
+  },
+  {
+   "slug": "combinations",
+   "number": 77,
+   "title": "Combinations",
+   "url": "https://leetcode.com/problems/combinations/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Choose from start; prune when not enough left",
+   "topicIds": [
+    "s5-1"
+   ]
+  },
+  {
+   "slug": "combination-sum",
+   "number": 39,
+   "title": "Combination Sum",
+   "url": "https://leetcode.com/problems/combination-sum/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Recurse with i (reuse allowed)",
+   "topicIds": [
+    "s5-1"
+   ]
+  },
+  {
+   "slug": "combination-sum-ii",
+   "number": 40,
+   "title": "Combination Sum II",
+   "url": "https://leetcode.com/problems/combination-sum-ii/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Recurse with i + 1, skip duplicates",
+   "topicIds": [
+    "s5-1"
+   ]
+  },
+  {
+   "slug": "combination-sum-iii",
+   "number": 216,
+   "title": "Combination Sum III",
+   "url": "https://leetcode.com/problems/combination-sum-iii/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Numbers 1–9",
+   "topicIds": [
+    "s5-1"
+   ]
+  },
+  {
+   "slug": "letter-combinations-of-a-phone-number",
+   "number": 17,
+   "title": "Letter Combinations of a Phone Number",
+   "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "One digit per level",
+   "topicIds": [
+    "s5-1"
+   ]
+  },
+  {
+   "slug": "word-search",
+   "number": 79,
+   "title": "Word Search",
+   "url": "https://leetcode.com/problems/word-search/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "DFS on grid; mark/unmark the cell",
+   "topicIds": [
+    "s5-1"
+   ]
+  },
+  {
+   "slug": "palindrome-partitioning",
+   "number": 131,
+   "title": "Palindrome Partitioning",
+   "url": "https://leetcode.com/problems/palindrome-partitioning/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Cut where the prefix is a palindrome",
+   "topicIds": [
+    "s5-1"
+   ]
+  },
+  {
+   "slug": "restore-ip-addresses",
+   "number": 93,
+   "title": "Restore IP Addresses",
+   "url": "https://leetcode.com/problems/restore-ip-addresses/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "4 parts, each 0–255, no leading zeros",
+   "topicIds": [
+    "s5-1"
+   ]
+  },
+  {
+   "slug": "partition-to-k-equal-sum-subsets",
+   "number": 698,
+   "title": "Partition to K Equal Sum Subsets",
+   "url": "https://leetcode.com/problems/partition-to-k-equal-sum-subsets/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Sort desc; fill buckets; prune",
+   "topicIds": [
+    "s5-1"
+   ]
+  },
+  {
+   "slug": "maximum-length-of-a-concatenated-string-with-unique-characters",
+   "number": 1239,
+   "title": "Maximum Length of a Concatenated String with Unique Characters",
+   "url": "https://leetcode.com/problems/maximum-length-of-a-concatenated-string-with-unique-characters/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Bitmask of letters",
+   "topicIds": [
+    "s5-1"
+   ]
+  },
+  {
+   "slug": "n-queens",
+   "number": 51,
+   "title": "N-Queens",
+   "url": "https://leetcode.com/problems/n-queens/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "Sets for cols, r+c, r−c",
+   "topicIds": [
+    "s5-1"
+   ]
+  },
+  {
+   "slug": "n-queens-ii",
+   "number": 52,
+   "title": "N-Queens II",
+   "url": "https://leetcode.com/problems/n-queens-ii/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "Count only",
+   "topicIds": [
+    "s5-1"
+   ]
+  },
+  {
+   "slug": "sudoku-solver",
+   "number": 37,
+   "title": "Sudoku Solver",
+   "url": "https://leetcode.com/problems/sudoku-solver/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "Try 1–9 in each empty cell",
+   "topicIds": [
+    "s5-1"
+   ]
+  },
+  {
+   "slug": "binary-tree-inorder-traversal",
+   "number": 94,
+   "title": "Binary Tree Inorder Traversal",
+   "url": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Do the iterative version too",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "binary-tree-preorder-traversal",
+   "number": 144,
+   "title": "Binary Tree Preorder Traversal",
+   "url": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Stack: push right then left",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "binary-tree-postorder-traversal",
+   "number": 145,
+   "title": "Binary Tree Postorder Traversal",
+   "url": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Reverse of (root, right, left)",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "invert-binary-tree",
+   "number": 226,
+   "title": "Invert Binary Tree",
+   "url": "https://leetcode.com/problems/invert-binary-tree/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Swap children recursively",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "maximum-depth-of-binary-tree",
+   "number": 104,
+   "title": "Maximum Depth of Binary Tree",
+   "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "1 + max(left, right)",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "minimum-depth-of-binary-tree",
+   "number": 111,
+   "title": "Minimum Depth of Binary Tree",
+   "url": "https://leetcode.com/problems/minimum-depth-of-binary-tree/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Careful with one-child nodes; BFS is cleaner",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "diameter-of-binary-tree",
+   "number": 543,
+   "title": "Diameter of Binary Tree",
+   "url": "https://leetcode.com/problems/diameter-of-binary-tree/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Height function + global best",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "balanced-binary-tree",
+   "number": 110,
+   "title": "Balanced Binary Tree",
+   "url": "https://leetcode.com/problems/balanced-binary-tree/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Return −1 for unbalanced",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "same-tree",
+   "number": 100,
+   "title": "Same Tree",
+   "url": "https://leetcode.com/problems/same-tree/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Compare recursively",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "symmetric-tree",
+   "number": 101,
+   "title": "Symmetric Tree",
+   "url": "https://leetcode.com/problems/symmetric-tree/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Mirror compare (left.left vs right.right)",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "subtree-of-another-tree",
+   "number": 572,
+   "title": "Subtree of Another Tree",
+   "url": "https://leetcode.com/problems/subtree-of-another-tree/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "sameTree at every node",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "path-sum",
+   "number": 112,
+   "title": "Path Sum",
+   "url": "https://leetcode.com/problems/path-sum/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Subtract as you go down",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "binary-tree-paths",
+   "number": 257,
+   "title": "Binary Tree Paths",
+   "url": "https://leetcode.com/problems/binary-tree-paths/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Backtracking on path",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "convert-sorted-array-to-binary-search-tree",
+   "number": 108,
+   "title": "Convert Sorted Array to Binary Search Tree",
+   "url": "https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Middle as root",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "count-complete-tree-nodes",
+   "number": 222,
+   "title": "Count Complete Tree Nodes",
+   "url": "https://leetcode.com/problems/count-complete-tree-nodes/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Compare left/right heights for O(log² n)",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "binary-tree-level-order-traversal",
+   "number": 102,
+   "title": "Binary Tree Level Order Traversal",
+   "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "BFS by level",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "binary-tree-right-side-view",
+   "number": 199,
+   "title": "Binary Tree Right Side View",
+   "url": "https://leetcode.com/problems/binary-tree-right-side-view/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Last node of each level",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "binary-tree-zigzag-level-order-traversal",
+   "number": 103,
+   "title": "Binary Tree Zigzag Level Order Traversal",
+   "url": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Reverse every other level",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "maximum-width-of-binary-tree",
+   "number": 662,
+   "title": "Maximum Width of Binary Tree",
+   "url": "https://leetcode.com/problems/maximum-width-of-binary-tree/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Index nodes 2i, 2i+1 (normalize per level to avoid overflow)",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "count-good-nodes-in-binary-tree",
+   "number": 1448,
+   "title": "Count Good Nodes in Binary Tree",
+   "url": "https://leetcode.com/problems/count-good-nodes-in-binary-tree/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Pass max-so-far down",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "validate-binary-search-tree",
+   "number": 98,
+   "title": "Validate Binary Search Tree",
+   "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Pass (min, max) bounds down",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "kth-smallest-element-in-a-bst",
+   "number": 230,
+   "title": "Kth Smallest Element in a BST",
+   "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Inorder, stop at k",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "lowest-common-ancestor-of-a-binary-search-tree",
+   "number": 235,
+   "title": "Lowest Common Ancestor of a Binary Search Tree",
+   "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Split point by value",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "lowest-common-ancestor-of-a-binary-tree",
+   "number": 236,
+   "title": "Lowest Common Ancestor of a Binary Tree",
+   "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Return node if found in both sides",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+   "number": 105,
+   "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+   "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Map value → inorder index",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "construct-binary-tree-from-inorder-and-postorder-traversal",
+   "number": 106,
+   "title": "Construct Binary Tree from Inorder and Postorder Traversal",
+   "url": "https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Build right subtree first",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "path-sum-ii",
+   "number": 113,
+   "title": "Path Sum II",
+   "url": "https://leetcode.com/problems/path-sum-ii/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Backtracking",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "path-sum-iii",
+   "number": 437,
+   "title": "Path Sum III",
+   "url": "https://leetcode.com/problems/path-sum-iii/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Prefix sum on the root-to-node path",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "sum-root-to-leaf-numbers",
+   "number": 129,
+   "title": "Sum Root to Leaf Numbers",
+   "url": "https://leetcode.com/problems/sum-root-to-leaf-numbers/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Pass number × 10 + val",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "flatten-binary-tree-to-linked-list",
+   "number": 114,
+   "title": "Flatten Binary Tree to Linked List",
+   "url": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Reverse preorder with prev",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "populating-next-right-pointers-in-each-node",
+   "number": 116,
+   "title": "Populating Next Right Pointers in Each Node",
+   "url": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Use existing next links level by level",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "all-nodes-distance-k-in-binary-tree",
+   "number": 863,
+   "title": "All Nodes Distance K in Binary Tree",
+   "url": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Add parent links → BFS",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "delete-node-in-a-bst",
+   "number": 450,
+   "title": "Delete Node in a BST",
+   "url": "https://leetcode.com/problems/delete-node-in-a-bst/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Replace with inorder successor",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "insert-into-a-binary-search-tree",
+   "number": 701,
+   "title": "Insert into a Binary Search Tree",
+   "url": "https://leetcode.com/problems/insert-into-a-binary-search-tree/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Walk down",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "binary-search-tree-iterator",
+   "number": 173,
+   "title": "Binary Search Tree Iterator",
+   "url": "https://leetcode.com/problems/binary-search-tree-iterator/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Controlled inorder with a stack",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "binary-tree-maximum-path-sum",
+   "number": 124,
+   "title": "Binary Tree Maximum Path Sum",
+   "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "Return best single branch; drop negatives",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "serialize-and-deserialize-binary-tree",
+   "number": 297,
+   "title": "Serialize and Deserialize Binary Tree",
+   "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "Preorder with # for nil",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "vertical-order-traversal-of-a-binary-tree",
+   "number": 987,
+   "title": "Vertical Order Traversal of a Binary Tree",
+   "url": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "Sort by (col, row, value)",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "slug": "implement-trie-prefix-tree",
+   "number": 208,
+   "title": "Implement Trie (Prefix Tree)",
+   "url": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Template in file 02",
+   "topicIds": [
+    "s5-3"
+   ]
+  },
+  {
+   "slug": "design-add-and-search-words-data-structure",
+   "number": 211,
+   "title": "Design Add and Search Words Data Structure",
+   "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "DFS on .",
+   "topicIds": [
+    "s5-3"
+   ]
+  },
+  {
+   "slug": "search-suggestions-system",
+   "number": 1268,
+   "title": "Search Suggestions System",
+   "url": "https://leetcode.com/problems/search-suggestions-system/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Trie or sort + binary search (autocomplete: great iOS discussion)",
+   "topicIds": [
+    "s5-3"
+   ]
+  },
+  {
+   "slug": "replace-words",
+   "number": 648,
+   "title": "Replace Words",
+   "url": "https://leetcode.com/problems/replace-words/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Shortest root prefix",
+   "topicIds": [
+    "s5-3"
+   ]
+  },
+  {
+   "slug": "longest-word-in-dictionary",
+   "number": 720,
+   "title": "Longest Word in Dictionary",
+   "url": "https://leetcode.com/problems/longest-word-in-dictionary/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Each prefix must be a word",
+   "topicIds": [
+    "s5-3"
+   ]
+  },
+  {
+   "slug": "maximum-xor-of-two-numbers-in-an-array",
+   "number": 421,
+   "title": "Maximum XOR of Two Numbers in an Array",
+   "url": "https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Bitwise trie; choose opposite bit",
+   "topicIds": [
+    "s5-3"
+   ]
+  },
+  {
+   "slug": "word-search-ii",
+   "number": 212,
+   "title": "Word Search II",
+   "url": "https://leetcode.com/problems/word-search-ii/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "Trie of words + grid DFS; prune found words",
+   "topicIds": [
+    "s5-3"
+   ]
+  },
+  {
+   "slug": "kth-largest-element-in-a-stream",
+   "number": 703,
+   "title": "Kth Largest Element in a Stream",
+   "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Min-heap of size k",
+   "topicIds": [
+    "s5-4"
+   ]
+  },
+  {
+   "slug": "last-stone-weight",
+   "number": 1046,
+   "title": "Last Stone Weight",
+   "url": "https://leetcode.com/problems/last-stone-weight/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Max-heap",
+   "topicIds": [
+    "s5-4"
+   ]
+  },
+  {
+   "slug": "k-closest-points-to-origin",
+   "number": 973,
+   "title": "K Closest Points to Origin",
+   "url": "https://leetcode.com/problems/k-closest-points-to-origin/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Max-heap of size k by distance²",
+   "topicIds": [
+    "s5-4"
+   ]
+  },
+  {
+   "slug": "kth-largest-element-in-an-array",
+   "number": 215,
+   "title": "Kth Largest Element in an Array",
+   "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Heap O(n log k) or Quickselect O(n) avg",
+   "topicIds": [
+    "s5-4"
+   ]
+  },
+  {
+   "slug": "task-scheduler",
+   "number": 621,
+   "title": "Task Scheduler",
+   "url": "https://leetcode.com/problems/task-scheduler/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Formula with max frequency, or heap + cooldown queue",
+   "topicIds": [
+    "s5-4"
+   ]
+  },
+  {
+   "slug": "design-twitter",
+   "number": 355,
+   "title": "Design Twitter",
+   "url": "https://leetcode.com/problems/design-twitter/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Merge k recent lists with heap (feed design!)",
+   "topicIds": [
+    "s5-4"
+   ]
+  },
+  {
+   "slug": "top-k-frequent-words",
+   "number": 692,
+   "title": "Top K Frequent Words",
+   "url": "https://leetcode.com/problems/top-k-frequent-words/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Heap with custom tie-break",
+   "topicIds": [
+    "s5-4"
+   ]
+  },
+  {
+   "slug": "sort-characters-by-frequency",
+   "number": 451,
+   "title": "Sort Characters By Frequency",
+   "url": "https://leetcode.com/problems/sort-characters-by-frequency/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Count + sort or buckets",
+   "topicIds": [
+    "s5-4"
+   ]
+  },
+  {
+   "slug": "reorganize-string",
+   "number": 767,
+   "title": "Reorganize String",
+   "url": "https://leetcode.com/problems/reorganize-string/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Place most frequent, hold back previous",
+   "topicIds": [
+    "s5-4"
+   ]
+  },
+  {
+   "slug": "find-k-closest-elements",
+   "number": 658,
+   "title": "Find K Closest Elements",
+   "url": "https://leetcode.com/problems/find-k-closest-elements/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Binary search window start",
+   "topicIds": [
+    "s5-4"
+   ]
+  },
+  {
+   "slug": "find-k-pairs-with-smallest-sums",
+   "number": 373,
+   "title": "Find K Pairs with Smallest Sums",
+   "url": "https://leetcode.com/problems/find-k-pairs-with-smallest-sums/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Heap seeded with (i, 0)",
+   "topicIds": [
+    "s5-4"
+   ]
+  },
+  {
+   "slug": "kth-smallest-element-in-a-sorted-matrix",
+   "number": 378,
+   "title": "Kth Smallest Element in a Sorted Matrix",
+   "url": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Heap of row heads, or binary search on value",
+   "topicIds": [
+    "s5-4"
+   ]
+  },
+  {
+   "slug": "furthest-building-you-can-reach",
+   "number": 1642,
+   "title": "Furthest Building You Can Reach",
+   "url": "https://leetcode.com/problems/furthest-building-you-can-reach/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Ladders for largest climbs (min-heap)",
+   "topicIds": [
+    "s5-4"
+   ]
+  },
+  {
+   "slug": "single-threaded-cpu",
+   "number": 1834,
+   "title": "Single-Threaded CPU",
+   "url": "https://leetcode.com/problems/single-threaded-cpu/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Sort by time + heap (scheduler simulation)",
+   "topicIds": [
+    "s5-4"
+   ]
+  },
+  {
+   "slug": "find-median-from-data-stream",
+   "number": 295,
+   "title": "Find Median from Data Stream",
+   "url": "https://leetcode.com/problems/find-median-from-data-stream/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "Max-heap (low half) + min-heap (high half)",
+   "topicIds": [
+    "s5-4"
+   ]
+  },
+  {
+   "slug": "ipo",
+   "number": 502,
+   "title": "IPO",
+   "url": "https://leetcode.com/problems/ipo/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "Sort by capital; max-heap of profits",
+   "topicIds": [
+    "s5-4"
+   ]
+  },
+  {
+   "slug": "flood-fill",
+   "number": 733,
+   "title": "Flood Fill",
+   "url": "https://leetcode.com/problems/flood-fill/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Grid DFS (check newColor == oldColor)",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "find-if-path-exists-in-graph",
+   "number": 1971,
+   "title": "Find if Path Exists in Graph",
+   "url": "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "BFS/DFS or union-find",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "find-the-town-judge",
+   "number": 997,
+   "title": "Find the Town Judge",
+   "url": "https://leetcode.com/problems/find-the-town-judge/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "In-degree − out-degree = n − 1",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "number-of-islands",
+   "number": 200,
+   "title": "Number of Islands",
+   "url": "https://leetcode.com/problems/number-of-islands/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "DFS sink each island",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "max-area-of-island",
+   "number": 695,
+   "title": "Max Area of Island",
+   "url": "https://leetcode.com/problems/max-area-of-island/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "DFS returns size",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "clone-graph",
+   "number": 133,
+   "title": "Clone Graph",
+   "url": "https://leetcode.com/problems/clone-graph/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Map old → new during DFS",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "walls-and-gates",
+   "number": 286,
+   "title": "Walls and Gates",
+   "url": "https://leetcode.com/problems/walls-and-gates/",
+   "difficulty": "M",
+   "core": true,
+   "premium": true,
+   "hint": "Multi-source BFS from gates",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "rotting-oranges",
+   "number": 994,
+   "title": "Rotting Oranges",
+   "url": "https://leetcode.com/problems/rotting-oranges/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Multi-source BFS, count minutes",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "pacific-atlantic-water-flow",
+   "number": 417,
+   "title": "Pacific Atlantic Water Flow",
+   "url": "https://leetcode.com/problems/pacific-atlantic-water-flow/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "DFS from both oceans inward",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "surrounded-regions",
+   "number": 130,
+   "title": "Surrounded Regions",
+   "url": "https://leetcode.com/problems/surrounded-regions/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Mark border-connected Os first",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "01-matrix",
+   "number": 542,
+   "title": "01 Matrix",
+   "url": "https://leetcode.com/problems/01-matrix/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Multi-source BFS from zeros",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "shortest-path-in-binary-matrix",
+   "number": 1091,
+   "title": "Shortest Path in Binary Matrix",
+   "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "BFS with 8 directions",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "number-of-enclaves",
+   "number": 1020,
+   "title": "Number of Enclaves",
+   "url": "https://leetcode.com/problems/number-of-enclaves/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Remove border-connected land",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "as-far-from-land-as-possible",
+   "number": 1162,
+   "title": "As Far from Land as Possible",
+   "url": "https://leetcode.com/problems/as-far-from-land-as-possible/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Multi-source BFS",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "number-of-provinces",
+   "number": 547,
+   "title": "Number of Provinces",
+   "url": "https://leetcode.com/problems/number-of-provinces/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "DFS on adjacency matrix or union-find",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "keys-and-rooms",
+   "number": 841,
+   "title": "Keys and Rooms",
+   "url": "https://leetcode.com/problems/keys-and-rooms/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "DFS reachability",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "is-graph-bipartite",
+   "number": 785,
+   "title": "Is Graph Bipartite?",
+   "url": "https://leetcode.com/problems/is-graph-bipartite/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "2-coloring with BFS",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "course-schedule",
+   "number": 207,
+   "title": "Course Schedule",
+   "url": "https://leetcode.com/problems/course-schedule/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Topological sort; cycle → false",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "course-schedule-ii",
+   "number": 210,
+   "title": "Course Schedule II",
+   "url": "https://leetcode.com/problems/course-schedule-ii/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Return the topological order",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "find-eventual-safe-states",
+   "number": 802,
+   "title": "Find Eventual Safe States",
+   "url": "https://leetcode.com/problems/find-eventual-safe-states/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Reverse graph + Kahn, or DFS colors",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "graph-valid-tree",
+   "number": 261,
+   "title": "Graph Valid Tree",
+   "url": "https://leetcode.com/problems/graph-valid-tree/",
+   "difficulty": "M",
+   "core": true,
+   "premium": true,
+   "hint": "n−1 edges and connected (union-find)",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "number-of-connected-components-in-an-undirected-graph",
+   "number": 323,
+   "title": "Number of Connected Components in an Undirected Graph",
+   "url": "https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/",
+   "difficulty": "M",
+   "core": true,
+   "premium": true,
+   "hint": "Union-find components",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "redundant-connection",
+   "number": 684,
+   "title": "Redundant Connection",
+   "url": "https://leetcode.com/problems/redundant-connection/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "First union that returns false",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "accounts-merge",
+   "number": 721,
+   "title": "Accounts Merge",
+   "url": "https://leetcode.com/problems/accounts-merge/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Union-find on emails",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "evaluate-division",
+   "number": 399,
+   "title": "Evaluate Division",
+   "url": "https://leetcode.com/problems/evaluate-division/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Weighted graph + DFS",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "most-stones-removed-with-same-row-or-column",
+   "number": 947,
+   "title": "Most Stones Removed with Same Row or Column",
+   "url": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Stones − components",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "word-ladder",
+   "number": 127,
+   "title": "Word Ladder",
+   "url": "https://leetcode.com/problems/word-ladder/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "BFS; wildcard pattern buckets (h*t)",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "making-a-large-island",
+   "number": 827,
+   "title": "Making A Large Island",
+   "url": "https://leetcode.com/problems/making-a-large-island/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "Label islands with sizes, try each 0",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "alien-dictionary",
+   "number": 269,
+   "title": "Alien Dictionary",
+   "url": "https://leetcode.com/problems/alien-dictionary/",
+   "difficulty": "H",
+   "core": false,
+   "premium": true,
+   "hint": "Edges from adjacent words + topological sort",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "slug": "network-delay-time",
+   "number": 743,
+   "title": "Network Delay Time",
+   "url": "https://leetcode.com/problems/network-delay-time/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Dijkstra",
+   "topicIds": [
+    "s5-6"
+   ]
+  },
+  {
+   "slug": "min-cost-to-connect-all-points",
+   "number": 1584,
+   "title": "Min Cost to Connect All Points",
+   "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Prim's (heap) or Kruskal (union-find)",
+   "topicIds": [
+    "s5-6"
+   ]
+  },
+  {
+   "slug": "cheapest-flights-within-k-stops",
+   "number": 787,
+   "title": "Cheapest Flights Within K Stops",
+   "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Bellman–Ford for k+1 rounds",
+   "topicIds": [
+    "s5-6"
+   ]
+  },
+  {
+   "slug": "path-with-minimum-effort",
+   "number": 1631,
+   "title": "Path With Minimum Effort",
+   "url": "https://leetcode.com/problems/path-with-minimum-effort/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Dijkstra on max edge",
+   "topicIds": [
+    "s5-6"
+   ]
+  },
+  {
+   "slug": "path-with-maximum-probability",
+   "number": 1514,
+   "title": "Path with Maximum Probability",
+   "url": "https://leetcode.com/problems/path-with-maximum-probability/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Dijkstra with a max-heap",
+   "topicIds": [
+    "s5-6"
+   ]
+  },
+  {
+   "slug": "find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance",
+   "number": 1334,
+   "title": "Find the City With the Smallest Number of Neighbors at a Threshold Distance",
+   "url": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Floyd–Warshall",
+   "topicIds": [
+    "s5-6"
+   ]
+  },
+  {
+   "slug": "swim-in-rising-water",
+   "number": 778,
+   "title": "Swim in Rising Water",
+   "url": "https://leetcode.com/problems/swim-in-rising-water/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "Dijkstra on max height",
+   "topicIds": [
+    "s5-6"
+   ]
+  },
+  {
+   "slug": "reconstruct-itinerary",
+   "number": 332,
+   "title": "Reconstruct Itinerary",
+   "url": "https://leetcode.com/problems/reconstruct-itinerary/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "Hierholzer (Eulerian path), sorted edges",
+   "topicIds": [
+    "s5-6"
+   ]
+  },
+  {
+   "slug": "critical-connections-in-a-network",
+   "number": 1192,
+   "title": "Critical Connections in a Network",
+   "url": "https://leetcode.com/problems/critical-connections-in-a-network/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "Tarjan's bridges (low-link)",
+   "topicIds": [
+    "s5-6"
+   ]
+  },
+  {
+   "slug": "fibonacci-number",
+   "number": 509,
+   "title": "Fibonacci Number",
+   "url": "https://leetcode.com/problems/fibonacci-number/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "All 4 versions: recursion, memo, table, 2 variables",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "n-th-tribonacci-number",
+   "number": 1137,
+   "title": "N-th Tribonacci Number",
+   "url": "https://leetcode.com/problems/n-th-tribonacci-number/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "3 variables",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "climbing-stairs",
+   "number": 70,
+   "title": "Climbing Stairs",
+   "url": "https://leetcode.com/problems/climbing-stairs/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Fibonacci",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "min-cost-climbing-stairs",
+   "number": 746,
+   "title": "Min Cost Climbing Stairs",
+   "url": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "dp[i] = cost[i] + min(dp[i+1], dp[i+2])",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "house-robber",
+   "number": 198,
+   "title": "House Robber",
+   "url": "https://leetcode.com/problems/house-robber/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Rob i + dp(i+2) vs. skip",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "house-robber-ii",
+   "number": 213,
+   "title": "House Robber II",
+   "url": "https://leetcode.com/problems/house-robber-ii/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Run twice: without first, without last",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "delete-and-earn",
+   "number": 740,
+   "title": "Delete and Earn",
+   "url": "https://leetcode.com/problems/delete-and-earn/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Becomes house robber on values",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "longest-palindromic-substring",
+   "number": 5,
+   "title": "Longest Palindromic Substring",
+   "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Expand around each center (2n−1 centers)",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "palindromic-substrings",
+   "number": 647,
+   "title": "Palindromic Substrings",
+   "url": "https://leetcode.com/problems/palindromic-substrings/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Same expansion, count",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "decode-ways",
+   "number": 91,
+   "title": "Decode Ways",
+   "url": "https://leetcode.com/problems/decode-ways/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "One digit (≠ 0) + two digits (10–26)",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "coin-change",
+   "number": 322,
+   "title": "Coin Change",
+   "url": "https://leetcode.com/problems/coin-change/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "dp[a] = min(dp[a − c] + 1)",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "word-break",
+   "number": 139,
+   "title": "Word Break",
+   "url": "https://leetcode.com/problems/word-break/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "dp[i] = can segment prefix of length i",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "longest-increasing-subsequence",
+   "number": 300,
+   "title": "Longest Increasing Subsequence",
+   "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "O(n²) DP, then O(n log n) with tails + binary search",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "partition-equal-subset-sum",
+   "number": 416,
+   "title": "Partition Equal Subset Sum",
+   "url": "https://leetcode.com/problems/partition-equal-subset-sum/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "0/1 knapsack to total/2 (iterate sums backwards)",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "perfect-squares",
+   "number": 279,
+   "title": "Perfect Squares",
+   "url": "https://leetcode.com/problems/perfect-squares/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Coin change with squares",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "combination-sum-iv",
+   "number": 377,
+   "title": "Combination Sum IV",
+   "url": "https://leetcode.com/problems/combination-sum-iv/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Count orderings: loop amount outside",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "minimum-cost-for-tickets",
+   "number": 983,
+   "title": "Minimum Cost For Tickets",
+   "url": "https://leetcode.com/problems/minimum-cost-for-tickets/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "dp over days with 1/7/30 options",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "number-of-longest-increasing-subsequence",
+   "number": 673,
+   "title": "Number of Longest Increasing Subsequence",
+   "url": "https://leetcode.com/problems/number-of-longest-increasing-subsequence/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Track length and count",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "largest-divisible-subset",
+   "number": 368,
+   "title": "Largest Divisible Subset",
+   "url": "https://leetcode.com/problems/largest-divisible-subset/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "LIS-style + parent pointers",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "slug": "unique-paths",
+   "number": 62,
+   "title": "Unique Paths",
+   "url": "https://leetcode.com/problems/unique-paths/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Grid: top + left",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "unique-paths-ii",
+   "number": 63,
+   "title": "Unique Paths II",
+   "url": "https://leetcode.com/problems/unique-paths-ii/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Obstacles → 0",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "minimum-path-sum",
+   "number": 64,
+   "title": "Minimum Path Sum",
+   "url": "https://leetcode.com/problems/minimum-path-sum/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Grid min",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "triangle",
+   "number": 120,
+   "title": "Triangle",
+   "url": "https://leetcode.com/problems/triangle/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Bottom-up, one row",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "minimum-falling-path-sum",
+   "number": 931,
+   "title": "Minimum Falling Path Sum",
+   "url": "https://leetcode.com/problems/minimum-falling-path-sum/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Three parents",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "maximal-square",
+   "number": 221,
+   "title": "Maximal Square",
+   "url": "https://leetcode.com/problems/maximal-square/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "1 + min(top, left, diagonal)",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "longest-common-subsequence",
+   "number": 1143,
+   "title": "Longest Common Subsequence",
+   "url": "https://leetcode.com/problems/longest-common-subsequence/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Match → diagonal + 1, else max(top, left)",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "delete-operation-for-two-strings",
+   "number": 583,
+   "title": "Delete Operation for Two Strings",
+   "url": "https://leetcode.com/problems/delete-operation-for-two-strings/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Uses LCS",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "longest-palindromic-subsequence",
+   "number": 516,
+   "title": "Longest Palindromic Subsequence",
+   "url": "https://leetcode.com/problems/longest-palindromic-subsequence/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "LCS of s and reversed s",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "edit-distance",
+   "number": 72,
+   "title": "Edit Distance",
+   "url": "https://leetcode.com/problems/edit-distance/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Insert / delete / replace (classic)",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "interleaving-string",
+   "number": 97,
+   "title": "Interleaving String",
+   "url": "https://leetcode.com/problems/interleaving-string/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "dp[i][j] using s1[i] or s2[j]",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "best-time-to-buy-and-sell-stock-ii",
+   "number": 122,
+   "title": "Best Time to Buy and Sell Stock II",
+   "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Sum every rise (greedy) or 2-state DP",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "best-time-to-buy-and-sell-stock-with-cooldown",
+   "number": 309,
+   "title": "Best Time to Buy and Sell Stock with Cooldown",
+   "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "States: holding, sold, resting",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "coin-change-ii",
+   "number": 518,
+   "title": "Coin Change II",
+   "url": "https://leetcode.com/problems/coin-change-ii/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Count combinations: loop coins outside",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "target-sum",
+   "number": 494,
+   "title": "Target Sum",
+   "url": "https://leetcode.com/problems/target-sum/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Memo on (index, sum) or subset-sum transform",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "best-time-to-buy-and-sell-stock-iii",
+   "number": 123,
+   "title": "Best Time to Buy and Sell Stock III",
+   "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "4 states",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "best-time-to-buy-and-sell-stock-iv",
+   "number": 188,
+   "title": "Best Time to Buy and Sell Stock IV",
+   "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "Generalize to k transactions",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "longest-increasing-path-in-a-matrix",
+   "number": 329,
+   "title": "Longest Increasing Path in a Matrix",
+   "url": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "DFS + memo per cell",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "distinct-subsequences",
+   "number": 115,
+   "title": "Distinct Subsequences",
+   "url": "https://leetcode.com/problems/distinct-subsequences/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "Use or skip s[i] when it matches",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "burst-balloons",
+   "number": 312,
+   "title": "Burst Balloons",
+   "url": "https://leetcode.com/problems/burst-balloons/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "Interval DP: choose the last balloon to burst",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "regular-expression-matching",
+   "number": 10,
+   "title": "Regular Expression Matching",
+   "url": "https://leetcode.com/problems/regular-expression-matching/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "* = zero copies or one more copy",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "wildcard-matching",
+   "number": 44,
+   "title": "Wildcard Matching",
+   "url": "https://leetcode.com/problems/wildcard-matching/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "Similar to #10",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "minimum-insertion-steps-to-make-a-string-palindrome",
+   "number": 1312,
+   "title": "Minimum Insertion Steps to Make a String Palindrome",
+   "url": "https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "n − LPS",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "dungeon-game",
+   "number": 174,
+   "title": "Dungeon Game",
+   "url": "https://leetcode.com/problems/dungeon-game/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "Fill from the bottom-right",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "slug": "assign-cookies",
+   "number": 455,
+   "title": "Assign Cookies",
+   "url": "https://leetcode.com/problems/assign-cookies/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Sort both, match smallest",
+   "topicIds": [
+    "s6-3"
+   ]
+  },
+  {
+   "slug": "lemonade-change",
+   "number": 860,
+   "title": "Lemonade Change",
+   "url": "https://leetcode.com/problems/lemonade-change/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Prefer giving a 10",
+   "topicIds": [
+    "s6-3"
+   ]
+  },
+  {
+   "slug": "can-place-flowers",
+   "number": 605,
+   "title": "Can Place Flowers",
+   "url": "https://leetcode.com/problems/can-place-flowers/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Check neighbors",
+   "topicIds": [
+    "s6-3"
+   ]
+  },
+  {
+   "slug": "jump-game",
+   "number": 55,
+   "title": "Jump Game",
+   "url": "https://leetcode.com/problems/jump-game/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Track farthest reachable",
+   "topicIds": [
+    "s6-3"
+   ]
+  },
+  {
+   "slug": "jump-game-ii",
+   "number": 45,
+   "title": "Jump Game II",
+   "url": "https://leetcode.com/problems/jump-game-ii/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "BFS-like levels: current end, farthest",
+   "topicIds": [
+    "s6-3"
+   ]
+  },
+  {
+   "slug": "gas-station",
+   "number": 134,
+   "title": "Gas Station",
+   "url": "https://leetcode.com/problems/gas-station/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Reset start when the tank goes negative",
+   "topicIds": [
+    "s6-3"
+   ]
+  },
+  {
+   "slug": "hand-of-straights",
+   "number": 846,
+   "title": "Hand of Straights",
+   "url": "https://leetcode.com/problems/hand-of-straights/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Start groups from the smallest card",
+   "topicIds": [
+    "s6-3"
+   ]
+  },
+  {
+   "slug": "merge-triplets-to-form-target-triplet",
+   "number": 1899,
+   "title": "Merge Triplets to Form Target Triplet",
+   "url": "https://leetcode.com/problems/merge-triplets-to-form-target-triplet/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Use only triplets not exceeding target",
+   "topicIds": [
+    "s6-3"
+   ]
+  },
+  {
+   "slug": "partition-labels",
+   "number": 763,
+   "title": "Partition Labels",
+   "url": "https://leetcode.com/problems/partition-labels/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Last index of each letter",
+   "topicIds": [
+    "s6-3"
+   ]
+  },
+  {
+   "slug": "valid-parenthesis-string",
+   "number": 678,
+   "title": "Valid Parenthesis String",
+   "url": "https://leetcode.com/problems/valid-parenthesis-string/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Track min and max open count",
+   "topicIds": [
+    "s6-3"
+   ]
+  },
+  {
+   "slug": "minimum-number-of-arrows-to-burst-balloons",
+   "number": 452,
+   "title": "Minimum Number of Arrows to Burst Balloons",
+   "url": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Sort by end",
+   "topicIds": [
+    "s6-3"
+   ]
+  },
+  {
+   "slug": "two-city-scheduling",
+   "number": 1029,
+   "title": "Two City Scheduling",
+   "url": "https://leetcode.com/problems/two-city-scheduling/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Sort by cost difference",
+   "topicIds": [
+    "s6-3"
+   ]
+  },
+  {
+   "slug": "candy",
+   "number": 135,
+   "title": "Candy",
+   "url": "https://leetcode.com/problems/candy/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "Two passes: left → right, right → left",
+   "topicIds": [
+    "s6-3"
+   ]
+  },
+  {
+   "slug": "meeting-rooms",
+   "number": 252,
+   "title": "Meeting Rooms",
+   "url": "https://leetcode.com/problems/meeting-rooms/",
+   "difficulty": "E",
+   "core": true,
+   "premium": true,
+   "hint": "Sort; check overlap with previous",
+   "topicIds": [
+    "s6-4"
+   ]
+  },
+  {
+   "slug": "merge-intervals",
+   "number": 56,
+   "title": "Merge Intervals",
+   "url": "https://leetcode.com/problems/merge-intervals/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Sort by start, extend the last",
+   "topicIds": [
+    "s6-4"
+   ]
+  },
+  {
+   "slug": "insert-interval",
+   "number": 57,
+   "title": "Insert Interval",
+   "url": "https://leetcode.com/problems/insert-interval/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Before / overlapping / after",
+   "topicIds": [
+    "s6-4"
+   ]
+  },
+  {
+   "slug": "non-overlapping-intervals",
+   "number": 435,
+   "title": "Non-overlapping Intervals",
+   "url": "https://leetcode.com/problems/non-overlapping-intervals/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Sort by end; keep earliest ending",
+   "topicIds": [
+    "s6-4"
+   ]
+  },
+  {
+   "slug": "meeting-rooms-ii",
+   "number": 253,
+   "title": "Meeting Rooms II",
+   "url": "https://leetcode.com/problems/meeting-rooms-ii/",
+   "difficulty": "M",
+   "core": true,
+   "premium": true,
+   "hint": "Min-heap of end times, or sorted starts/ends",
+   "topicIds": [
+    "s6-4"
+   ]
+  },
+  {
+   "slug": "remove-covered-intervals",
+   "number": 1288,
+   "title": "Remove Covered Intervals",
+   "url": "https://leetcode.com/problems/remove-covered-intervals/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Sort start asc, end desc",
+   "topicIds": [
+    "s6-4"
+   ]
+  },
+  {
+   "slug": "my-calendar-i",
+   "number": 729,
+   "title": "My Calendar I",
+   "url": "https://leetcode.com/problems/my-calendar-i/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Check overlap (sorted structure for speed)",
+   "topicIds": [
+    "s6-4"
+   ]
+  },
+  {
+   "slug": "minimum-interval-to-include-each-query",
+   "number": 1851,
+   "title": "Minimum Interval to Include Each Query",
+   "url": "https://leetcode.com/problems/minimum-interval-to-include-each-query/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "Sort queries + heap by size",
+   "topicIds": [
+    "s6-4"
+   ]
+  },
+  {
+   "slug": "palindrome-number",
+   "number": 9,
+   "title": "Palindrome Number",
+   "url": "https://leetcode.com/problems/palindrome-number/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Reverse half the number",
+   "topicIds": [
+    "s6-5"
+   ]
+  },
+  {
+   "slug": "roman-to-integer",
+   "number": 13,
+   "title": "Roman to Integer",
+   "url": "https://leetcode.com/problems/roman-to-integer/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Subtract when smaller precedes larger",
+   "topicIds": [
+    "s6-5"
+   ]
+  },
+  {
+   "slug": "happy-number",
+   "number": 202,
+   "title": "Happy Number",
+   "url": "https://leetcode.com/problems/happy-number/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Cycle detection (set or fast/slow)",
+   "topicIds": [
+    "s6-5"
+   ]
+  },
+  {
+   "slug": "plus-one",
+   "number": 66,
+   "title": "Plus One",
+   "url": "https://leetcode.com/problems/plus-one/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Carry from the end",
+   "topicIds": [
+    "s6-5"
+   ]
+  },
+  {
+   "slug": "integer-to-roman",
+   "number": 12,
+   "title": "Integer to Roman",
+   "url": "https://leetcode.com/problems/integer-to-roman/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Greedy with value table",
+   "topicIds": [
+    "s6-5"
+   ]
+  },
+  {
+   "slug": "reverse-integer",
+   "number": 7,
+   "title": "Reverse Integer",
+   "url": "https://leetcode.com/problems/reverse-integer/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Check 32-bit overflow",
+   "topicIds": [
+    "s6-5"
+   ]
+  },
+  {
+   "slug": "powx-n",
+   "number": 50,
+   "title": "Pow(x, n)",
+   "url": "https://leetcode.com/problems/powx-n/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Fast exponentiation; negative n",
+   "topicIds": [
+    "s6-5"
+   ]
+  },
+  {
+   "slug": "multiply-strings",
+   "number": 43,
+   "title": "Multiply Strings",
+   "url": "https://leetcode.com/problems/multiply-strings/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Positions i+j and i+j+1",
+   "topicIds": [
+    "s6-5"
+   ]
+  },
+  {
+   "slug": "detect-squares",
+   "number": 2013,
+   "title": "Detect Squares",
+   "url": "https://leetcode.com/problems/detect-squares/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Count points; pick diagonal",
+   "topicIds": [
+    "s6-5"
+   ]
+  },
+  {
+   "slug": "count-primes",
+   "number": 204,
+   "title": "Count Primes",
+   "url": "https://leetcode.com/problems/count-primes/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Sieve of Eratosthenes",
+   "topicIds": [
+    "s6-5"
+   ]
+  },
+  {
+   "slug": "factorial-trailing-zeroes",
+   "number": 172,
+   "title": "Factorial Trailing Zeroes",
+   "url": "https://leetcode.com/problems/factorial-trailing-zeroes/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Count factors of 5",
+   "topicIds": [
+    "s6-5"
+   ]
+  },
+  {
+   "slug": "single-number",
+   "number": 136,
+   "title": "Single Number",
+   "url": "https://leetcode.com/problems/single-number/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "XOR everything",
+   "topicIds": [
+    "s6-6"
+   ]
+  },
+  {
+   "slug": "number-of-1-bits",
+   "number": 191,
+   "title": "Number of 1 Bits",
+   "url": "https://leetcode.com/problems/number-of-1-bits/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "n & (n − 1) loop",
+   "topicIds": [
+    "s6-6"
+   ]
+  },
+  {
+   "slug": "counting-bits",
+   "number": 338,
+   "title": "Counting Bits",
+   "url": "https://leetcode.com/problems/counting-bits/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "dp[i] = dp[i >> 1] + (i & 1)",
+   "topicIds": [
+    "s6-6"
+   ]
+  },
+  {
+   "slug": "reverse-bits",
+   "number": 190,
+   "title": "Reverse Bits",
+   "url": "https://leetcode.com/problems/reverse-bits/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "Shift out, shift in, 32 times",
+   "topicIds": [
+    "s6-6"
+   ]
+  },
+  {
+   "slug": "missing-number",
+   "number": 268,
+   "title": "Missing Number",
+   "url": "https://leetcode.com/problems/missing-number/",
+   "difficulty": "E",
+   "core": true,
+   "premium": false,
+   "hint": "XOR indices and values",
+   "topicIds": [
+    "s6-6"
+   ]
+  },
+  {
+   "slug": "power-of-two",
+   "number": 231,
+   "title": "Power of Two",
+   "url": "https://leetcode.com/problems/power-of-two/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "n > 0 && n & (n − 1) == 0",
+   "topicIds": [
+    "s6-6"
+   ]
+  },
+  {
+   "slug": "hamming-distance",
+   "number": 461,
+   "title": "Hamming Distance",
+   "url": "https://leetcode.com/problems/hamming-distance/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Popcount of XOR",
+   "topicIds": [
+    "s6-6"
+   ]
+  },
+  {
+   "slug": "sum-of-two-integers",
+   "number": 371,
+   "title": "Sum of Two Integers",
+   "url": "https://leetcode.com/problems/sum-of-two-integers/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "XOR = sum without carry; AND << 1 = carry (watch 64-bit Int in Swift)",
+   "topicIds": [
+    "s6-6"
+   ]
+  },
+  {
+   "slug": "single-number-ii",
+   "number": 137,
+   "title": "Single Number II",
+   "url": "https://leetcode.com/problems/single-number-ii/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Count each bit mod 3",
+   "topicIds": [
+    "s6-6"
+   ]
+  },
+  {
+   "slug": "single-number-iii",
+   "number": 260,
+   "title": "Single Number III",
+   "url": "https://leetcode.com/problems/single-number-iii/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Split by the lowest differing bit",
+   "topicIds": [
+    "s6-6"
+   ]
+  },
+  {
+   "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+   "number": 28,
+   "title": "Find the Index of the First Occurrence in a String",
+   "url": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Learn KMP (LPS array) here",
+   "topicIds": [
+    "s6-7"
+   ]
+  },
+  {
+   "slug": "repeated-substring-pattern",
+   "number": 459,
+   "title": "Repeated Substring Pattern",
+   "url": "https://leetcode.com/problems/repeated-substring-pattern/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "(s + s) without ends contains s, or KMP",
+   "topicIds": [
+    "s6-7"
+   ]
+  },
+  {
+   "slug": "reverse-words-in-a-string",
+   "number": 151,
+   "title": "Reverse Words in a String",
+   "url": "https://leetcode.com/problems/reverse-words-in-a-string/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Split, reverse, join (then try in place)",
+   "topicIds": [
+    "s6-7"
+   ]
+  },
+  {
+   "slug": "string-compression",
+   "number": 443,
+   "title": "String Compression",
+   "url": "https://leetcode.com/problems/string-compression/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Read and write pointers",
+   "topicIds": [
+    "s6-7"
+   ]
+  },
+  {
+   "slug": "string-to-integer-atoi",
+   "number": 8,
+   "title": "String to Integer (atoi)",
+   "url": "https://leetcode.com/problems/string-to-integer-atoi/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Spaces, sign, digits, clamp overflow",
+   "topicIds": [
+    "s6-7"
+   ]
+  },
+  {
+   "slug": "zigzag-conversion",
+   "number": 6,
+   "title": "Zigzag Conversion",
+   "url": "https://leetcode.com/problems/zigzag-conversion/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Row index bouncing",
+   "topicIds": [
+    "s6-7"
+   ]
+  },
+  {
+   "slug": "count-and-say",
+   "number": 38,
+   "title": "Count and Say",
+   "url": "https://leetcode.com/problems/count-and-say/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Run-length encoding",
+   "topicIds": [
+    "s6-7"
+   ]
+  },
+  {
+   "slug": "shortest-palindrome",
+   "number": 214,
+   "title": "Shortest Palindrome",
+   "url": "https://leetcode.com/problems/shortest-palindrome/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "KMP on s + \"#\" + reversed(s)",
+   "topicIds": [
+    "s6-7"
+   ]
+  },
+  {
+   "slug": "design-hashset",
+   "number": 705,
+   "title": "Design HashSet",
+   "url": "https://leetcode.com/problems/design-hashset/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Buckets + chaining",
+   "topicIds": [
+    "s6-8"
+   ]
+  },
+  {
+   "slug": "design-hashmap",
+   "number": 706,
+   "title": "Design HashMap",
+   "url": "https://leetcode.com/problems/design-hashmap/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Same, key-value",
+   "topicIds": [
+    "s6-8"
+   ]
+  },
+  {
+   "slug": "number-of-recent-calls",
+   "number": 933,
+   "title": "Number of Recent Calls",
+   "url": "https://leetcode.com/problems/number-of-recent-calls/",
+   "difficulty": "E",
+   "core": false,
+   "premium": false,
+   "hint": "Queue of timestamps",
+   "topicIds": [
+    "s6-8"
+   ]
+  },
+  {
+   "slug": "logger-rate-limiter",
+   "number": 359,
+   "title": "Logger Rate Limiter",
+   "url": "https://leetcode.com/problems/logger-rate-limiter/",
+   "difficulty": "E",
+   "core": true,
+   "premium": true,
+   "hint": "Map message → last time",
+   "topicIds": [
+    "s6-8"
+   ]
+  },
+  {
+   "slug": "design-circular-queue",
+   "number": 622,
+   "title": "Design Circular Queue",
+   "url": "https://leetcode.com/problems/design-circular-queue/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Array + head + count",
+   "topicIds": [
+    "s6-8"
+   ]
+  },
+  {
+   "slug": "design-circular-deque",
+   "number": 641,
+   "title": "Design Circular Deque",
+   "url": "https://leetcode.com/problems/design-circular-deque/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Same, both ends",
+   "topicIds": [
+    "s6-8"
+   ]
+  },
+  {
+   "slug": "design-browser-history",
+   "number": 1472,
+   "title": "Design Browser History",
+   "url": "https://leetcode.com/problems/design-browser-history/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Array + current index (like a navigation stack)",
+   "topicIds": [
+    "s6-8"
+   ]
+  },
+  {
+   "slug": "design-authentication-manager",
+   "number": 1797,
+   "title": "Design Authentication Manager",
+   "url": "https://leetcode.com/problems/design-authentication-manager/",
+   "difficulty": "M",
+   "core": true,
+   "premium": false,
+   "hint": "Map token → expiry (like token refresh)",
+   "topicIds": [
+    "s6-8"
+   ]
+  },
+  {
+   "slug": "design-hit-counter",
+   "number": 362,
+   "title": "Design Hit Counter",
+   "url": "https://leetcode.com/problems/design-hit-counter/",
+   "difficulty": "M",
+   "core": true,
+   "premium": true,
+   "hint": "Queue or 300 circular buckets",
+   "topicIds": [
+    "s6-8"
+   ]
+  },
+  {
+   "slug": "design-underground-system",
+   "number": 1396,
+   "title": "Design Underground System",
+   "url": "https://leetcode.com/problems/design-underground-system/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Two maps",
+   "topicIds": [
+    "s6-8"
+   ]
+  },
+  {
+   "slug": "peeking-iterator",
+   "number": 284,
+   "title": "Peeking Iterator",
+   "url": "https://leetcode.com/problems/peeking-iterator/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Cache the next element",
+   "topicIds": [
+    "s6-8"
+   ]
+  },
+  {
+   "slug": "flatten-nested-list-iterator",
+   "number": 341,
+   "title": "Flatten Nested List Iterator",
+   "url": "https://leetcode.com/problems/flatten-nested-list-iterator/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Stack of iterators",
+   "topicIds": [
+    "s6-8"
+   ]
+  },
+  {
+   "slug": "lfu-cache",
+   "number": 460,
+   "title": "LFU Cache",
+   "url": "https://leetcode.com/problems/lfu-cache/",
+   "difficulty": "H",
+   "core": true,
+   "premium": false,
+   "hint": "Frequency → ordered list + minFreq",
+   "topicIds": [
+    "s6-8"
+   ]
+  },
+  {
+   "slug": "range-sum-query-mutable",
+   "number": 307,
+   "title": "Range Sum Query – Mutable",
+   "url": "https://leetcode.com/problems/range-sum-query-mutable/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "Segment tree / Fenwick tree (BIT)",
+   "topicIds": [
+    "s6-9"
+   ]
+  },
+  {
+   "slug": "count-of-smaller-numbers-after-self",
+   "number": 315,
+   "title": "Count of Smaller Numbers After Self",
+   "url": "https://leetcode.com/problems/count-of-smaller-numbers-after-self/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "BIT or merge sort",
+   "topicIds": [
+    "s6-9"
+   ]
+  },
+  {
+   "slug": "reverse-pairs",
+   "number": 493,
+   "title": "Reverse Pairs",
+   "url": "https://leetcode.com/problems/reverse-pairs/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "Merge sort counting",
+   "topicIds": [
+    "s6-9"
+   ]
+  },
+  {
+   "slug": "the-skyline-problem",
+   "number": 218,
+   "title": "The Skyline Problem",
+   "url": "https://leetcode.com/problems/the-skyline-problem/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "Sweep line + heap",
+   "topicIds": [
+    "s6-9"
+   ]
+  },
+  {
+   "slug": "house-robber-iii",
+   "number": 337,
+   "title": "House Robber III",
+   "url": "https://leetcode.com/problems/house-robber-iii/",
+   "difficulty": "M",
+   "core": false,
+   "premium": false,
+   "hint": "DP on trees",
+   "topicIds": [
+    "s6-9"
+   ]
+  },
+  {
+   "slug": "shortest-path-visiting-all-nodes",
+   "number": 847,
+   "title": "Shortest Path Visiting All Nodes",
+   "url": "https://leetcode.com/problems/shortest-path-visiting-all-nodes/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "BFS + bitmask",
+   "topicIds": [
+    "s6-9"
+   ]
+  },
+  {
+   "slug": "maximum-profit-in-job-scheduling",
+   "number": 1235,
+   "title": "Maximum Profit in Job Scheduling",
+   "url": "https://leetcode.com/problems/maximum-profit-in-job-scheduling/",
+   "difficulty": "H",
+   "core": false,
+   "premium": false,
+   "hint": "Sort + DP + binary search",
+   "topicIds": [
+    "s6-9"
+   ]
+  }
+ ],
+ "templates": [
+  {
+   "id": "3.1",
+   "title": "Two pointers (opposite ends)",
+   "code": "var l = 0, r = nums.count - 1\nwhile l < r {\n    let sum = nums[l] + nums[r]\n    if sum == target { return [l, r] }\n    else if sum < target { l += 1 }\n    else { r -= 1 }\n}",
+   "source": "Pattern Templates"
+  },
+  {
+   "id": "3.2",
+   "title": "Sliding window (variable size)",
+   "code": "var count = [Character: Int]()\nvar left = 0, best = 0\nfor right in 0..<chars.count {\n    count[chars[right], default: 0] += 1             // 1. expand\n    while /* window is invalid */ count[chars[right]]! > 1 {\n        count[chars[left]]! -= 1                     // 2. shrink until valid\n        left += 1\n    }\n    best = max(best, right - left + 1)               // 3. update answer\n}",
+   "source": "Pattern Templates"
+  },
+  {
+   "id": "3.3",
+   "title": "Prefix sum + hashmap",
+   "code": "var seen = [0: 1]          // prefix sum 0 seen once\nvar prefix = 0, result = 0\nfor x in nums {\n    prefix += x\n    result += seen[prefix - k, default: 0]\n    seen[prefix, default: 0] += 1\n}",
+   "source": "Pattern Templates"
+  },
+  {
+   "id": "3.4",
+   "title": "Binary search: first index where condition is true (lower bound)",
+   "code": "var lo = 0, hi = nums.count          // search space [lo, hi)\nwhile lo < hi {\n    let mid = lo + (hi - lo) / 2\n    if nums[mid] >= target { hi = mid } else { lo = mid + 1 }\n}\nreturn lo                            // first index with nums[i] >= target (may be nums.count)",
+   "source": "Pattern Templates"
+  },
+  {
+   "id": "3.5",
+   "title": "Binary search on the answer",
+   "code": "func canFinish(_ speed: Int) -> Bool { /* greedy check */ true }\nvar lo = 1, hi = piles.max()!\nwhile lo < hi {\n    let mid = lo + (hi - lo) / 2\n    if canFinish(mid) { hi = mid } else { lo = mid + 1 }   // find the minimum feasible value\n}\nreturn lo",
+   "source": "Pattern Templates"
+  },
+  {
+   "id": "3.6",
+   "title": "Monotonic stack (next greater element)",
+   "code": "var result = [Int](repeating: -1, count: nums.count)\nvar stack = [Int]()                   // indices; values are decreasing\nfor i in 0..<nums.count {\n    while let top = stack.last, nums[top] < nums[i] {\n        result[top] = nums[i]\n        stack.removeLast()\n    }\n    stack.append(i)\n}",
+   "source": "Pattern Templates"
+  },
+  {
+   "id": "3.7",
+   "title": "Fast and slow pointers",
+   "code": "var slow = head, fast = head\nwhile fast != nil && fast?.next != nil {\n    slow = slow?.next\n    fast = fast?.next?.next\n    if slow === fast { return true }   // cycle\n}\n// when the loop ends without a cycle, slow is the middle",
+   "source": "Pattern Templates"
+  },
+  {
+   "id": "3.8",
+   "title": "Reverse a linked list",
+   "code": "var prev: ListNode? = nil, curr = head\nwhile let node = curr {\n    let next = node.next\n    node.next = prev\n    prev = node\n    curr = next\n}\nreturn prev",
+   "source": "Pattern Templates"
+  },
+  {
+   "id": "3.9",
+   "title": "Backtracking",
+   "code": "var result = [[Int]]()\nvar path = [Int]()\nfunc backtrack(_ start: Int) {\n    if /* goal reached */ path.count == k { result.append(path); return }\n    for i in start..<nums.count {\n        if i > start && nums[i] == nums[i - 1] { continue }   // skip duplicates (sorted input)\n        path.append(nums[i])                                  // choose\n        backtrack(i + 1)                                      // explore (i for reuse allowed)\n        path.removeLast()                                     // un-choose\n    }\n}",
+   "source": "Pattern Templates"
+  },
+  {
+   "id": "3.10",
+   "title": "Tree DFS returning a value (height / diameter style)",
+   "code": "var best = 0\nfunc height(_ node: TreeNode?) -> Int {\n    guard let node else { return 0 }\n    let l = height(node.left), r = height(node.right)\n    best = max(best, l + r)          // answer through this node\n    return 1 + max(l, r)             // value returned to parent\n}",
+   "source": "Pattern Templates"
+  },
+  {
+   "id": "3.11",
+   "title": "Tree BFS (level order)",
+   "code": "var result = [[Int]]()\nvar level = [TreeNode]()\nif let root { level = [root] }\nwhile !level.isEmpty {\n    result.append(level.map { $0.val })\n    level = level.flatMap { [$0.left, $0.right].compactMap { $0 } }\n}",
+   "source": "Pattern Templates"
+  },
+  {
+   "id": "3.12",
+   "title": "Grid DFS (islands)",
+   "code": "let dirs = [(1, 0), (-1, 0), (0, 1), (0, -1)]\nfunc dfs(_ r: Int, _ c: Int) {\n    guard r >= 0, r < rows, c >= 0, c < cols, grid[r][c] == \"1\" else { return }\n    grid[r][c] = \"0\"                   // mark visited\n    for (dr, dc) in dirs { dfs(r + dr, c + dc) }\n}",
+   "source": "Pattern Templates"
+  },
+  {
+   "id": "3.13",
+   "title": "Grid BFS (shortest path / multi-source)",
+   "code": "var queue = [(Int, Int)]()             // add all sources first for multi-source BFS\nvar head = 0, steps = 0\nwhile head < queue.count {\n    let levelEnd = queue.count\n    while head < levelEnd {\n        let (r, c) = queue[head]; head += 1\n        for (dr, dc) in dirs {\n            let nr = r + dr, nc = c + dc\n            guard nr >= 0, nr < rows, nc >= 0, nc < cols, !visited[nr][nc] else { continue }\n            visited[nr][nc] = true\n            queue.append((nr, nc))\n        }\n    }\n    steps += 1\n}",
+   "source": "Pattern Templates"
+  },
+  {
+   "id": "3.14",
+   "title": "Topological sort (Kahn's algorithm)",
+   "code": "var graph = [[Int]](repeating: [], count: n)\nvar indegree = [Int](repeating: 0, count: n)\nfor e in edges { graph[e[1]].append(e[0]); indegree[e[0]] += 1 }   // e[1] → e[0]\nvar queue = (0..<n).filter { indegree[$0] == 0 }\nvar head = 0\nvar order = [Int]()\nwhile head < queue.count {\n    let node = queue[head]; head += 1\n    order.append(node)\n    for next in graph[node] {\n        indegree[next] -= 1\n        if indegree[next] == 0 { queue.append(next) }\n    }\n}\nreturn order.count == n ? order : []   // fewer than n → cycle",
+   "source": "Pattern Templates"
+  },
+  {
+   "id": "3.15",
+   "title": "Dijkstra",
+   "code": "var dist = [Int](repeating: Int.max, count: n)\ndist[src] = 0\nvar heap = Heap<(Int, Int)> { $0.0 < $1.0 }    // (distance, node)\nheap.push((0, src))\nwhile let (d, node) = heap.pop() {\n    if d > dist[node] { continue }             // stale entry\n    for (next, w) in adj[node] where d + w < dist[next] {\n        dist[next] = d + w\n        heap.push((dist[next], next))\n    }\n}",
+   "source": "Pattern Templates"
+  },
+  {
+   "id": "3.16",
+   "title": "DP: top-down → bottom-up",
+   "code": "// Top-down (memoization): easiest to write first\nvar memo = [Int: Int]()\nfunc dp(_ i: Int) -> Int {\n    if i >= n { return 0 }\n    if let m = memo[i] { return m }\n    let ans = max(nums[i] + dp(i + 2), dp(i + 1))    // house robber\n    memo[i] = ans\n    return ans\n}\n\n// Bottom-up (tabulation): same recurrence, filled in reverse\nvar table = [Int](repeating: 0, count: n + 2)\nfor i in stride(from: n - 1, through: 0, by: -1) {\n    table[i] = max(nums[i] + table[i + 2], table[i + 1])\n}\n// Then optimize space: keep only the last 2 values",
+   "source": "Pattern Templates"
+  },
+  {
+   "id": "3.17",
+   "title": "Intervals (merge)",
+   "code": "let sorted = intervals.sorted { $0[0] < $1[0] }\nvar merged = [[Int]]()\nfor iv in sorted {\n    if let last = merged.last, iv[0] <= last[1] {\n        merged[merged.count - 1][1] = max(last[1], iv[1])\n    } else {\n        merged.append(iv)\n    }\n}",
+   "source": "Pattern Templates"
+  },
+  {
+   "id": "3.18",
+   "title": "Bit tricks",
+   "code": "x & 1                 // odd?\nx & (x - 1)           // drop lowest set bit (count bits, power of two check)\nx & -x                // lowest set bit\na ^ a == 0, a ^ 0 == a   // find the single number\nx.nonzeroBitCount     // popcount in Swift\n(mask >> i) & 1       // is bit i set\nmask | (1 << i)       // set bit i",
+   "source": "Pattern Templates"
+  },
+  {
+   "id": "tk-queue-o-1-amortized-dequeue",
+   "title": "Queue (O(1) amortized dequeue)",
+   "code": "struct Queue<T> {\n    private var items: [T] = []\n    private var head = 0\n    var isEmpty: Bool { head >= items.count }\n    var count: Int { items.count - head }\n    mutating func push(_ x: T) { items.append(x) }\n    mutating func pop() -> T? {\n        guard head < items.count else { return nil }\n        let x = items[head]\n        head += 1\n        if head > 64 && head * 2 > items.count {   // occasionally compact memory\n            items.removeFirst(head); head = 0\n        }\n        return x\n    }\n}",
+   "source": "Swift Toolkit"
+  },
+  {
+   "id": "tk-heap-priority-queue",
+   "title": "Heap / priority queue",
+   "code": "struct Heap<T> {\n    private var items: [T] = []\n    private let higherPriority: (T, T) -> Bool   // `<` = min-heap, `>` = max-heap\n\n    init(_ higherPriority: @escaping (T, T) -> Bool) { self.higherPriority = higherPriority }\n\n    var isEmpty: Bool { items.isEmpty }\n    var count: Int { items.count }\n    var peek: T? { items.first }\n\n    mutating func push(_ x: T) {\n        items.append(x)\n        var child = items.count - 1\n        while child > 0 {\n            let parent = (child - 1) / 2\n            guard higherPriority(items[child], items[parent]) else { break }\n            items.swapAt(child, parent)\n            child = parent\n        }\n    }\n\n    mutating func pop() -> T? {\n        guard !items.isEmpty else { return nil }\n        items.swapAt(0, items.count - 1)\n        let top = items.removeLast()\n        var parent = 0\n        while true {\n            let left = 2 * parent + 1, right = left + 1\n            var best = parent\n            if left < items.count && higherPriority(items[left], items[best]) { best = left }\n            if right < items.count && higherPriority(items[right], items[best]) { best = right }\n            if best == parent { break }\n            items.swapAt(parent, best)\n            parent = best\n        }\n        return top\n    }\n}\n\nvar minHeap = Heap<Int>(<)\nvar maxHeap = Heap<Int>(>)\nvar byDistance = Heap<(dist: Int, node: Int)> { $0.dist < $1.dist }   // Dijkstra",
+   "source": "Swift Toolkit"
+  },
+  {
+   "id": "tk-deque-for-sliding-window-maximum",
+   "title": "Deque (for sliding window maximum)",
+   "code": "var dq = [Int]()   // stores indices\nvar head = 0\n// push back:  while dq.count > head && nums[dq.last!] <= x { dq.removeLast() }; dq.append(i)\n// pop front:  if dq[head] <= i - k { head += 1 }\n// front:      dq[head]",
+   "source": "Swift Toolkit"
+  },
+  {
+   "id": "tk-union-find-disjoint-set",
+   "title": "Union-Find (disjoint set)",
+   "code": "struct UnionFind {\n    private var parent: [Int]\n    private var rank: [Int]\n    private(set) var components: Int\n\n    init(_ n: Int) {\n        parent = Array(0..<n)\n        rank = Array(repeating: 0, count: n)\n        components = n\n    }\n\n    mutating func find(_ x: Int) -> Int {\n        if parent[x] != x { parent[x] = find(parent[x]) }   // path compression\n        return parent[x]\n    }\n\n    @discardableResult\n    mutating func union(_ a: Int, _ b: Int) -> Bool {\n        let ra = find(a), rb = find(b)\n        if ra == rb { return false }            // already connected → a cycle\n        if rank[ra] < rank[rb] { parent[ra] = rb }\n        else if rank[ra] > rank[rb] { parent[rb] = ra }\n        else { parent[rb] = ra; rank[ra] += 1 }\n        components -= 1\n        return true\n    }\n}",
+   "source": "Swift Toolkit"
+  },
+  {
+   "id": "tk-trie",
+   "title": "Trie",
+   "code": "final class TrieNode {\n    var children: [Character: TrieNode] = [:]\n    var isEnd = false\n}\n\nfinal class Trie {\n    private let root = TrieNode()\n\n    func insert(_ word: String) {\n        var node = root\n        for c in word {\n            if node.children[c] == nil { node.children[c] = TrieNode() }\n            node = node.children[c]!\n        }\n        node.isEnd = true\n    }\n\n    func search(_ word: String) -> Bool { find(word)?.isEnd ?? false }\n    func startsWith(_ prefix: String) -> Bool { find(prefix) != nil }\n\n    private func find(_ s: String) -> TrieNode? {\n        var node = root\n        for c in s {\n            guard let next = node.children[c] else { return nil }\n            node = next\n        }\n        return node\n    }\n}",
+   "source": "Swift Toolkit"
+  }
+ ],
+ "weeks": [
+  {
+   "week": 1,
+   "pattern": "Arrays and hashing",
+   "sheetRef": "04 §1",
+   "target": "10 (core first)",
+   "targetCount": 10,
+   "milestone": "Use Dictionary / Set fluently in Swift",
+   "topicIds": [
+    "s4-1",
+    "s4-1-prefix-sums-and-matrix"
+   ]
+  },
+  {
+   "week": 2,
+   "pattern": "Hashing + prefix sums + matrix",
+   "sheetRef": "04 §1",
+   "target": "10",
+   "targetCount": 10,
+   "milestone": "Prefix sum + hashmap trick (#560)",
+   "topicIds": [
+    "s4-1",
+    "s4-1-prefix-sums-and-matrix"
+   ]
+  },
+  {
+   "week": 3,
+   "pattern": "Two pointers",
+   "sheetRef": "04 §2",
+   "target": "10",
+   "targetCount": 10,
+   "milestone": "3Sum without hints",
+   "topicIds": [
+    "s4-2"
+   ]
+  },
+  {
+   "week": 4,
+   "pattern": "Stack + monotonic stack",
+   "sheetRef": "04 §4",
+   "target": "10",
+   "targetCount": 10,
+   "milestone": "Daily Temperatures in 15 min",
+   "topicIds": [
+    "s4-4"
+   ]
+  },
+  {
+   "week": 5,
+   "pattern": "Binary search (incl. \"search on answer\")",
+   "sheetRef": "04 §5",
+   "target": "10",
+   "targetCount": 10,
+   "milestone": "Koko Eating Bananas without hints",
+   "topicIds": [
+    "s4-5"
+   ]
+  },
+  {
+   "week": 6,
+   "pattern": "Sliding window",
+   "sheetRef": "04 §3",
+   "target": "10",
+   "targetCount": 10,
+   "milestone": "Minimum Window Substring (hard) attempted",
+   "topicIds": [
+    "s4-3"
+   ]
+  },
+  {
+   "week": 7,
+   "pattern": "Linked list",
+   "sheetRef": "04 §6",
+   "target": "10",
+   "targetCount": 10,
+   "milestone": "LRU Cache implemented in Swift",
+   "topicIds": [
+    "s4-6"
+   ]
+  },
+  {
+   "week": 8,
+   "pattern": "Recursion and backtracking",
+   "sheetRef": "05 §1",
+   "target": "10",
+   "targetCount": 10,
+   "milestone": "Subsets / Permutations template from memory",
+   "topicIds": [
+    "s5-1"
+   ]
+  },
+  {
+   "week": 9,
+   "pattern": "Binary trees (DFS, BFS)",
+   "sheetRef": "05 §2",
+   "target": "10",
+   "targetCount": 10,
+   "milestone": "All traversals, iterative + recursive",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "week": 10,
+   "pattern": "BST + harder trees",
+   "sheetRef": "05 §2",
+   "target": "10",
+   "targetCount": 10,
+   "milestone": "Serialize/Deserialize Binary Tree",
+   "topicIds": [
+    "s5-2"
+   ]
+  },
+  {
+   "week": 11,
+   "pattern": "Heap / priority queue",
+   "sheetRef": "05 §4",
+   "target": "10",
+   "targetCount": 10,
+   "milestone": "Find Median from Data Stream",
+   "topicIds": [
+    "s5-4"
+   ]
+  },
+  {
+   "week": 12,
+   "pattern": "Graphs: BFS/DFS on grids and adjacency lists",
+   "sheetRef": "05 §5",
+   "target": "10",
+   "targetCount": 10,
+   "milestone": "Number of Islands + Rotting Oranges in 20 min",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "week": 13,
+   "pattern": "Graphs: topological sort, union-find",
+   "sheetRef": "05 §5",
+   "target": "10",
+   "targetCount": 10,
+   "milestone": "Course Schedule I/II, Accounts Merge",
+   "topicIds": [
+    "s5-5"
+   ]
+  },
+  {
+   "week": 14,
+   "pattern": "Intervals + advanced graphs (Dijkstra, MST)",
+   "sheetRef": "06 §4, 05 §6",
+   "target": "10",
+   "targetCount": 10,
+   "milestone": "Dijkstra template from memory",
+   "topicIds": [
+    "s6-4",
+    "s5-6"
+   ]
+  },
+  {
+   "week": 15,
+   "pattern": "1D dynamic programming",
+   "sheetRef": "06 §1",
+   "target": "10",
+   "targetCount": 10,
+   "milestone": "Know memoization → tabulation conversion",
+   "topicIds": [
+    "s6-1"
+   ]
+  },
+  {
+   "week": 16,
+   "pattern": "2D dynamic programming",
+   "sheetRef": "06 §2",
+   "target": "10",
+   "targetCount": 10,
+   "milestone": "LCS and Edit Distance without hints",
+   "topicIds": [
+    "s6-2"
+   ]
+  },
+  {
+   "week": 17,
+   "pattern": "Tries",
+   "sheetRef": "05 §3",
+   "target": "6 + revise DP",
+   "targetCount": 6,
+   "milestone": "Search Suggestions System (autocomplete)",
+   "topicIds": [
+    "s5-3"
+   ]
+  },
+  {
+   "week": 18,
+   "pattern": "Greedy",
+   "sheetRef": "06 §3",
+   "target": "10",
+   "targetCount": 10,
+   "milestone": "Jump Game II, Gas Station",
+   "topicIds": [
+    "s6-3"
+   ]
+  },
+  {
+   "week": 19,
+   "pattern": "Bit manipulation + math",
+   "sheetRef": "06 §5, §6",
+   "target": "10",
+   "targetCount": 10,
+   "milestone": "XOR tricks, fast power",
+   "topicIds": [
+    "s6-5"
+   ]
+  },
+  {
+   "week": 20,
+   "pattern": "Strings (KMP, parsing) + weak patterns",
+   "sheetRef": "06 §7",
+   "target": "8 + 4 weak",
+   "targetCount": 8,
+   "milestone": "",
+   "topicIds": [
+    "s6-7"
+   ]
+  },
+  {
+   "week": 21,
+   "pattern": "Revise trees and graphs (re-solve ⭐)",
+   "sheetRef": "05",
+   "target": "10 re-solves",
+   "targetCount": 10,
+   "milestone": "",
+   "topicIds": [
+    "s5-1",
+    "s5-2",
+    "s5-3",
+    "s5-4",
+    "s5-5",
+    "s5-6"
+   ]
+  },
+  {
+   "week": 22,
+   "pattern": "Design problems (LRU, LFU, rate limiter, iterators)",
+   "sheetRef": "06 §8",
+   "target": "8",
+   "targetCount": 8,
+   "milestone": "Design questions in 30 min",
+   "topicIds": [
+    "s6-8"
+   ]
+  },
+  {
+   "week": 23,
+   "pattern": "Mixed timed practice + mocks",
+   "sheetRef": "all",
+   "target": "12 (random ⭐)",
+   "targetCount": 12,
+   "milestone": "3 mocks this week",
+   "topicIds": []
+  },
+  {
+   "week": 24,
+   "pattern": "Final revision + company-tagged problems",
+   "sheetRef": "all",
+   "target": "Company lists",
+   "targetCount": null,
+   "milestone": "Ready to interview",
+   "topicIds": []
+  }
+ ],
+ "checkpoints": [
+  {
+   "afterWeek": 8,
+   "title": "Checkpoint 1",
+   "milestone": "2 timed mocks: 2 mediums in 50 min each"
+  },
+  {
+   "afterWeek": 14,
+   "title": "Checkpoint 2",
+   "milestone": "3 mocks + 1 LeetCode contest"
+  }
+ ],
+ "monthlyTargets": [
+  {
+   "month": 1,
+   "totalLabel": "35–40",
+   "total": 35,
+   "mediums": 15,
+   "hards": 0,
+   "contest": "—"
+  },
+  {
+   "month": 2,
+   "totalLabel": "75",
+   "total": 75,
+   "mediums": 40,
+   "hards": 2,
+   "contest": "First contest"
+  },
+  {
+   "month": 3,
+   "totalLabel": "115",
+   "total": 115,
+   "mediums": 65,
+   "hards": 5,
+   "contest": "Solve Q1–Q2 consistently"
+  },
+  {
+   "month": 4,
+   "totalLabel": "150",
+   "total": 150,
+   "mediums": 90,
+   "hards": 10,
+   "contest": "~1500"
+  },
+  {
+   "month": 5,
+   "totalLabel": "185",
+   "total": 185,
+   "mediums": 115,
+   "hards": 15,
+   "contest": "~1600"
+  },
+  {
+   "month": 6,
+   "totalLabel": "210–230",
+   "total": 210,
+   "mediums": 135,
+   "hards": 20,
+   "contest": "1600–1750"
+  }
+ ],
+ "dailyScheduleMd": "## Daily schedule (Track A)\n\n### Weekdays (45–60 min)\n| Day | Activity |\n|---|---|\n| Monday | Learn the week's pattern (template + 1 ⭐ problem with explanation) |\n| Tuesday | 2 new problems (UMPIRE method) |\n| Wednesday | 2 new problems |\n| Thursday | 2 new problems, one solved **aloud** (record yourself) |\n| Friday | 1 new problem + re-solve 1 problem from day 3 or day 10 of the spacing schedule |\n\n### Weekend (~2 hours each day)\n| Day | Activity |\n|---|---|\n| Saturday | 3 new problems (1 harder one), **or** the LeetCode Weekly Contest (Sunday morning in India; check the time) |\n| Sunday | **Revision**: re-solve 4–6 old problems from blank, timed + update notes + plan next week |\n\n### Track B (intensive) daily routine (2–2.5 hours)\n- 20 min: re-solve 1 old problem (spaced repetition)\n- 90 min: 3 new problems (UMPIRE, timed)\n- 20 min: review solutions of today's problems (better approaches, cleaner code)\n- 10 min: notes\n\n---",
+ "checklist": [
+  {
+   "id": "week-0-setup-1",
+   "group": "Week 0 setup",
+   "text": "Big-O: time and space complexity, best/average/worst case, amortized analysis (array append), recursion complexity (recursion tree)"
+  },
+  {
+   "id": "week-0-setup-2",
+   "group": "Week 0 setup",
+   "text": "Read 02-Swift-DSA-Toolkit.md; implement Heap, Queue, Deque, Union-Find yourself"
+  },
+  {
+   "id": "week-0-setup-3",
+   "group": "Week 0 setup",
+   "text": "Learn the constraint → complexity table in 03-Pattern-Templates.md"
+  },
+  {
+   "id": "week-0-setup-4",
+   "group": "Week 0 setup",
+   "text": "Set up your tracker (file 07)"
+  },
+  {
+   "id": "final-checklist-before-applying-1",
+   "group": "Final checklist before applying",
+   "text": "All ⭐ problems solved at least once alone (~160)"
+  },
+  {
+   "id": "final-checklist-before-applying-2",
+   "group": "Final checklist before applying",
+   "text": "All ⭐ problems marked 🔁 re-solved from blank"
+  },
+  {
+   "id": "final-checklist-before-applying-3",
+   "group": "Final checklist before applying",
+   "text": "Can write from memory: binary search, BFS, DFS, topological sort, Dijkstra, union-find, heap, trie, backtracking, LRU cache"
+  },
+  {
+   "id": "final-checklist-before-applying-4",
+   "group": "Final checklist before applying",
+   "text": "6+ mock interviews done with self-scores"
+  },
+  {
+   "id": "final-checklist-before-applying-5",
+   "group": "Final checklist before applying",
+   "text": "4+ LeetCode contests done"
+  },
+  {
+   "id": "final-checklist-before-applying-6",
+   "group": "Final checklist before applying",
+   "text": "HackerRank Interview Prep Kit core sections done (for online assessments)"
+  },
+  {
+   "id": "final-checklist-before-applying-7",
+   "group": "Final checklist before applying",
+   "text": "Medium problems in ≤ 30 minutes, about 70% of the time"
+  },
+  {
+   "id": "final-checklist-before-applying-8",
+   "group": "Final checklist before applying",
+   "text": "dsa-notes.md revision sheet ready"
+  }
+ ],
+ "guides": [
+  {
+   "id": "start-here",
+   "title": "Start Here: Strategy & Method",
+   "md": "## DSA Mastery Plan: Start Here\n\nA structured plan to go from \"I can solve some easy problems\" to **solving most medium problems in 25–30 minutes**, which is the level that clears product-company interviews.\n\nWritten for an iOS engineer who solves problems in **Swift** and runs this alongside the iOS study plan (`~/Desktop/iOS-Career-Plan/02-24-Week-Study-Plan.md`). The weekly DSA pattern order here matches that plan.\n\n---\n\n## Files in this folder\n\n| File | What it is | When to use |\n|---|---|---|\n| `00-README-Start-Here.md` | Strategy, method, rules (this file) | Read fully once, re-read monthly |\n| `01-Roadmap-and-Timetable.md` | Phases, 24-week timetable, daily schedule, milestones | Every Sunday when planning the week |\n| `02-Swift-DSA-Toolkit.md` | Swift tricks, pitfalls, and ready-made Heap / Queue / Deque / Union-Find / Trie | Week 0, then whenever needed |\n| `03-Pattern-Templates.md` | How to recognize each pattern + code templates in Swift | Before starting each new pattern |\n| `04-Problem-Sheet-Foundations.md` | Arrays, hashing, two pointers, sliding window, stack, binary search, linked list | Weeks 1–8 |\n| `05-Problem-Sheet-Trees-Graphs.md` | Backtracking, trees, tries, heaps, graphs, advanced graphs | Weeks 8–14 |\n| `06-Problem-Sheet-DP-Greedy-Advanced.md` | DP, greedy, intervals, math, bits, strings, design, advanced topics | Weeks 14–24 |\n| `07-Platforms-Contests-and-Interview-Day.md` | All platform links, contest plan, mock plan, interview-day strategy, tracker | Ongoing |\n\n**About 360 problems in total.**\n- ⭐ = **core** (~163 problems, mostly from the Blind 75 / NeetCode 150 lists). **These are mandatory.**\n- No star = extra practice for the same pattern. Do these after the core, or when a pattern feels weak.\n- 🔒 = LeetCode Premium. A free version exists on NeetCode's practice page (search by name) or LintCode.\n\n---\n\n## Honest expectations\n\n| Stage | What it looks like | Typical time (at ~10 problems/week) |\n|---|---|---|\n| 0. Beginner | Can't start mediums without help | — |\n| 1. Pattern learner | Solves mediums after seeing a similar one | 6–8 weeks |\n| 2. Pattern user | Recognizes the pattern within 5 minutes for most mediums | 3–4 months |\n| 3. Interview-ready | Solves ~70% of unseen mediums in 30 minutes while explaining | 5–6 months (150–200 problems done properly) |\n| 4. Strong | Most mediums + some hards; good in contests | 9–12 months |\n\n**Interview-ready is reached by solving problems deeply and re-solving them, not by solving 1,000 problems once.** 200 problems done properly beats 600 done by reading solutions.\n\n---\n\n## The learning method (follow this for every pattern)\n\n### Step 1: Learn the pattern (day 1 of the week, 45–60 min)\n1. Watch the NeetCode video for the pattern's first ⭐ problem, or read the pattern section in `03-Pattern-Templates.md`.\n2. Type the template from memory into Xcode / LeetCode. Repeat until you can write it without looking.\n\n### Step 2: Solve with the UMPIRE method (every problem)\n| Step | What you do | Time |\n|---|---|---|\n| **U**nderstand | Restate the problem. Write 2–3 examples, including edge cases (empty, one element, duplicates, negatives, very large) | 3–5 min |\n| **M**atch | Which pattern fits? Check the constraints (see the table in file 03) | 2–3 min |\n| **P**lan | Write the steps in plain English or comments. State the time and space complexity *before* coding | 5 min |\n| **I**mplement | Write clean code with clear names | 10–15 min |\n| **R**eview | Dry-run the code by hand on one example. Look for off-by-one errors and empty input | 3 min |\n| **E**valuate | Final complexity; could it be better? | 2 min |\n\n### Step 3: The \"stuck\" rule\n- **Stuck for 20–25 minutes with no progress?** Read the hint column in the sheet. Try for 10 more minutes.\n- **Still stuck?** Watch/read the solution, **close it**, wait 1 hour, then write it from scratch yourself.\n- Mark it 🔁 (needs a re-solve). A problem only counts as done when you have solved it alone.\n\n### Step 4: Spaced repetition (the most skipped and most important step)\nRe-solve every problem marked 🔁 or ⭐ on this schedule:\n- **Day 3** → **Day 10** → **Day 30**, from a blank editor, timed.\n- Sunday is revision day: re-solve 4–6 old problems (see the timetable).\n\n### Step 5: Write a 3-line note per problem\nIn a `dsa-notes.md` file (or a spreadsheet; see the tracker in file 07):\n```\n#560 Subarray Sum Equals K | Prefix sum + hashmap | O(n)/O(n)\nTrick: count[prefix - k]; seed count[0] = 1\nMistake I made: tried sliding window (fails because of negative numbers)\n```\nThese notes become your revision sheet before interviews.\n\n---\n\n## Rules\n\n1. **Solve in Swift**, the language you'll use in iOS interviews. Learn the Swift-specific traps (file 02) early.\n2. **No AI help while solving.** Use AI only after solving, to review your code or explain a concept.\n3. **Always say the complexity aloud.** Interviewers grade communication as much as code.\n4. **Time yourself.** Targets: Easy ≤ 15 min, Medium ≤ 30 min, Hard ≤ 45 min (by month 4).\n5. **Talk while solving** at least twice a week (record yourself). Silent solving doesn't transfer to interviews.\n6. **Quality over count.** Never chase streaks with easy problems you already know.\n7. **Weak pattern? Go back.** If you fail 2 problems of a pattern in a mock, redo 3 more from the sheet that week.\n\n---\n\n## What interviewers actually evaluate\n\n| Signal | How to show it |\n|---|---|\n| Problem understanding | Clarifying questions, examples, edge cases before coding |\n| Approach | Brute force first (in words), then optimize, with reasons |\n| Coding | Clean, readable Swift; good names; small helper functions |\n| Correctness | Dry-run and test without being asked |\n| Complexity | Correct Big-O for time and space |\n| Communication | Thinking aloud; accepting hints well |\n\nA correct optimal solution in silence can score **lower** than a slightly slower solution explained clearly.\n\n---\n\n## Quick start (today)\n\n1. Read `02-Swift-DSA-Toolkit.md` and type the Heap and Queue implementations yourself.\n2. Create accounts on LeetCode and NeetCode.\n3. Open `04-Problem-Sheet-Foundations.md` and solve: 1. Two Sum, 217. Contains Duplicate, 242. Valid Anagram.\n4. Create your tracker (template in file 07).\n"
+  },
+  {
+   "id": "roadmap",
+   "title": "Roadmap & Timetable",
+   "md": "# DSA Roadmap and Timetable\n\n## Choose your track\n\n| Track | Daily time | Duration | Who it's for |\n|---|---|---|---|\n| **A. Parallel (recommended)** | 45–60 min on weekdays + ~2 hours on Saturday and Sunday | 24 weeks | Doing the iOS study plan at the same time |\n| **B. Intensive** | 2–2.5 hours daily | 14–16 weeks | DSA is your only focus (e.g. a notice period before switching) |\n\nTrack B uses the same week order but merges weeks: do 1.5–2 weeks of Track A content per calendar week.\n\n---\n\n## Roadmap (dependency order)\n\n```\nBig-O + Swift toolkit\n        │\nArrays & Hashing ──► Two Pointers ──► Sliding Window\n        │                                   │\n     Stack ──► Binary Search ──► Linked List │\n        │                                   │\nRecursion & Backtracking ◄──────────────────┘\n        │\nTrees (DFS/BFS) ──► BST ──► Tries\n        │\nHeap / Priority Queue\n        │\nGraphs (BFS/DFS) ──► Topological sort ──► Union-Find ──► Shortest paths / MST\n        │\nIntervals ──► Greedy\n        │\n1D DP ──► 2D DP ──► (Advanced DP)\n        │\nBit manipulation, Math, Strings (KMP), Design problems\n        │\nMixed practice, Mocks, Contests\n```\n\n---\n\n## Week 0 (2–3 days before starting)\n- [ ] Big-O: time and space complexity, best/average/worst case, amortized analysis (array append), recursion complexity (recursion tree)\n- [ ] Read `02-Swift-DSA-Toolkit.md`; implement Heap, Queue, Deque, Union-Find yourself\n- [ ] Learn the constraint → complexity table in `03-Pattern-Templates.md`\n- [ ] Set up your tracker (file 07)\n\n---\n\n## 24-week timetable (Track A)\n\n**Weekly target:** about 10 new problems + 4–6 re-solves.\n\"Core\" = the ⭐ problems of that pattern in the problem sheets. \"Extra\" = non-star problems if time permits.\n\n| Week | Pattern | Sheet | New problems (target) | Milestone |\n|---|---|---|---|---|\n| 1 | Arrays and hashing | 04 §1 | 10 (core first) | Use `Dictionary` / `Set` fluently in Swift |\n| 2 | Hashing + prefix sums + matrix | 04 §1 | 10 | Prefix sum + hashmap trick (#560) |\n| 3 | Two pointers | 04 §2 | 10 | 3Sum without hints |\n| 4 | Stack + monotonic stack | 04 §4 | 10 | Daily Temperatures in 15 min |\n| 5 | Binary search (incl. \"search on answer\") | 04 §5 | 10 | Koko Eating Bananas without hints |\n| 6 | Sliding window | 04 §3 | 10 | Minimum Window Substring (hard) attempted |\n| 7 | Linked list | 04 §6 | 10 | LRU Cache implemented in Swift |\n| 8 | Recursion and backtracking | 05 §1 | 10 | Subsets / Permutations template from memory |\n| — | **Checkpoint 1** (end of week 8) | | | 2 timed mocks: 2 mediums in 50 min each |\n| 9 | Binary trees (DFS, BFS) | 05 §2 | 10 | All traversals, iterative + recursive |\n| 10 | BST + harder trees | 05 §2 | 10 | Serialize/Deserialize Binary Tree |\n| 11 | Heap / priority queue | 05 §4 | 10 | Find Median from Data Stream |\n| 12 | Graphs: BFS/DFS on grids and adjacency lists | 05 §5 | 10 | Number of Islands + Rotting Oranges in 20 min |\n| 13 | Graphs: topological sort, union-find | 05 §5 | 10 | Course Schedule I/II, Accounts Merge |\n| 14 | Intervals + advanced graphs (Dijkstra, MST) | 06 §4, 05 §6 | 10 | Dijkstra template from memory |\n| — | **Checkpoint 2** (end of week 14) | | | 3 mocks + 1 LeetCode contest |\n| 15 | 1D dynamic programming | 06 §1 | 10 | Know memoization → tabulation conversion |\n| 16 | 2D dynamic programming | 06 §2 | 10 | LCS and Edit Distance without hints |\n| 17 | Tries | 05 §3 | 6 + revise DP | Search Suggestions System (autocomplete) |\n| 18 | Greedy | 06 §3 | 10 | Jump Game II, Gas Station |\n| 19 | Bit manipulation + math | 06 §5, §6 | 10 | XOR tricks, fast power |\n| 20 | Strings (KMP, parsing) + weak patterns | 06 §7 | 8 + 4 weak | — |\n| 21 | Revise trees and graphs (re-solve ⭐) | 05 | 10 re-solves | — |\n| 22 | Design problems (LRU, LFU, rate limiter, iterators) | 06 §8 | 8 | Design questions in 30 min |\n| 23 | Mixed timed practice + mocks | all | 12 (random ⭐) | 3 mocks this week |\n| 24 | Final revision + company-tagged problems | all | Company lists | Ready to interview |\n\n**Weeks 25+ (maintenance while interviewing):** 1 problem/day, 1 contest/week, re-solve ⭐ problems you marked 🔁.\n\n---\n\n## Daily schedule (Track A)\n\n### Weekdays (45–60 min)\n| Day | Activity |\n|---|---|\n| Monday | Learn the week's pattern (template + 1 ⭐ problem with explanation) |\n| Tuesday | 2 new problems (UMPIRE method) |\n| Wednesday | 2 new problems |\n| Thursday | 2 new problems, one solved **aloud** (record yourself) |\n| Friday | 1 new problem + re-solve 1 problem from day 3 or day 10 of the spacing schedule |\n\n### Weekend (~2 hours each day)\n| Day | Activity |\n|---|---|\n| Saturday | 3 new problems (1 harder one), **or** the LeetCode Weekly Contest (Sunday morning in India; check the time) |\n| Sunday | **Revision**: re-solve 4–6 old problems from blank, timed + update notes + plan next week |\n\n### Track B (intensive) daily routine (2–2.5 hours)\n- 20 min: re-solve 1 old problem (spaced repetition)\n- 90 min: 3 new problems (UMPIRE, timed)\n- 20 min: review solutions of today's problems (better approaches, cleaner code)\n- 10 min: notes\n\n---\n\n## Milestones and self-tests\n\n| By end of | You should be able to |\n|---|---|\n| Week 4 | Solve easy array/hash/stack problems in ≤ 15 min; explain Big-O of everything you write |\n| Week 8 | Solve standard mediums from weeks 1–8 in ≤ 30 min; write backtracking from memory |\n| Week 14 | Write BFS, DFS, topological sort, union-find, Dijkstra, and heap from memory without errors |\n| Week 18 | Turn a recursive DP into memoization and then tabulation; solve classic DP mediums |\n| Week 24 | Solve 2 unseen mediums in 50–60 min while talking; attempt hards calmly |\n\n## Checkpoint mock format\n- Pick 2 random ⭐ problems you have **not** solved (or solved over a month ago), from different patterns\n- 50 minutes total, camera/recording on, talk aloud\n- Score yourself 1–4 on: understanding, approach, code, testing, communication\n- Any score ≤ 2 → add 3 problems of that pattern to next week\n\n---\n\n## Progress targets\n\n| Month | Total solved (unique) | Mediums | Hards | Contest rating goal (optional) |\n|---|---|---|---|---|\n| 1 | 35–40 | 15 | 0 | — |\n| 2 | 75 | 40 | 2 | First contest |\n| 3 | 115 | 65 | 5 | Solve Q1–Q2 consistently |\n| 4 | 150 | 90 | 10 | ~1500 |\n| 5 | 185 | 115 | 15 | ~1600 |\n| 6 | 210–230 | 135 | 20+ | 1600–1750 |\n\nRatings are optional. Contests build speed and stress tolerance, but the problem sheets come first.\n"
+  },
+  {
+   "id": "swift-toolkit",
+   "title": "Swift DSA Toolkit",
+   "md": "# Swift DSA Toolkit\n\nSwift is a great interview language, but it has **traps** (string indexing, no built-in heap or queue) that cost time if you meet them for the first time in an interview. Learn this file in week 0.\n\n---\n\n## 1. Strings: the #1 Swift trap\n\n```swift\nlet s = \"hello\"\n// s[0]  ❌ does not compile: String is not indexed by Int\n\n// ✅ Convert once, then index in O(1)\nlet chars = Array(s)               // [Character]\nlet bytes = Array(s.utf8)          // [UInt8], fastest for ASCII-only problems\nlet first = chars[0]\n\n// Character ↔ number (lowercase letters)\nlet a = Character(\"a\").asciiValue!            // 97\nlet index = Int(chars[1].asciiValue! - a)     // 'e' → 4\nlet back = Character(UnicodeScalar(UInt8(index) + a))  // 4 → \"e\"\n\n// Frequency of 26 letters\nvar freq = [Int](repeating: 0, count: 26)\nfor b in s.utf8 { freq[Int(b - 97)] += 1 }\n\n// Building strings\nvar result = [Character]()\nresult.append(\"x\")\nlet str = String(result)\n\n// Useful\nc.isLetter; c.isNumber; c.isUppercase; c.lowercased()   // lowercased() returns a String\ns.split(separator: \" \")    // [Substring], skips empty pieces\ns.components(separatedBy: \" \")  // [String], keeps empty pieces (needs Foundation)\nString(s.reversed())\nInt(\"42\")                  // Int? (nil if invalid)\nString(repeating: \"ab\", count: 3)\n```\n\n**Rules:** `s.count` is O(n). Don't use `s.index(s.startIndex, offsetBy: i)` inside loops (O(n) each time). Convert to an array at the start.\n\n---\n\n## 2. Arrays and collections\n\n```swift\nvar arr = [Int](repeating: 0, count: n)\nvar grid = Array(repeating: Array(repeating: 0, count: cols), count: rows)\nvar visited = Array(repeating: Array(repeating: false, count: cols), count: rows)\n\narr.append(5)          // amortized O(1)\narr.removeLast()       // O(1)\narr.removeFirst()      // ❌ O(n): don't use as a queue\narr.insert(1, at: 0)   // O(n)\narr.swapAt(i, j)\narr.reverse()          // in place\narr.sort()             // in place, O(n log n)\narr.sort { $0[0] < $1[0] }          // sort intervals by start\nlet sorted = arr.sorted(by: >)      // descending copy\narr.max(); arr.min()                // Optional\narr.firstIndex(of: 3)               // O(n)\narr.reduce(0, +)\nArray(arr[1..<3])                   // ArraySlice → Array (slices keep original indices!)\n\n// Iteration\nfor (i, x) in arr.enumerated() { }\nfor i in stride(from: n - 1, through: 0, by: -1) { }   // reverse loop\nfor i in (0..<n).reversed() { }\n// ⚠️ 0..<n crashes if n < 0; 0...n-1 crashes if n == 0\n```\n\n---\n\n## 3. Dictionary and Set\n\n```swift\nvar count = [Int: Int]()\ncount[x, default: 0] += 1              // frequency counting\nif let v = count[key] { }              // lookup returns Optional\ncount[key] = nil                       // remove\nfor (k, v) in count { }                // order NOT guaranteed\n\nvar groups = [String: [String]]()\ngroups[key, default: []].append(word)  // group anagrams\n\nvar seen = Set<Int>()\nseen.insert(x)                         // returns (inserted: Bool, memberAfterInsert:)\nif seen.contains(x) { }\nseen.remove(x)\n\n// Keys must be Hashable: tuples are NOT Hashable → use a struct or encode as a string/int\nstruct Point: Hashable { let r: Int; let c: Int }\nlet key = r * cols + c                 // fast grid key\n```\n\n---\n\n## 4. Numbers and overflow\n\n```swift\nInt.max, Int.min        // 64-bit on all modern devices\n// Swift traps (crashes) on overflow!  Int.max + 1 → crash\nlet mid = lo + (hi - lo) / 2           // safe midpoint\na &+ b                                 // wrapping add (rarely needed)\nabs(x); max(a, b); min(a, b, c)\nx % m                                  // can be negative for negative x → ((x % m) + m) % m\nDouble(a) / Double(b)\nInt(Double(x).squareRoot())\nlet MOD = 1_000_000_007\n```\n\n---\n\n## 5. Things Swift doesn't have built in (write your own)\n\n`swift-collections` has `Heap` and `Deque`, but **online judges and interviewers may not allow it**. Be able to write these in 3–5 minutes.\n\n### Queue (O(1) amortized dequeue)\n```swift\nstruct Queue<T> {\n    private var items: [T] = []\n    private var head = 0\n    var isEmpty: Bool { head >= items.count }\n    var count: Int { items.count - head }\n    mutating func push(_ x: T) { items.append(x) }\n    mutating func pop() -> T? {\n        guard head < items.count else { return nil }\n        let x = items[head]\n        head += 1\n        if head > 64 && head * 2 > items.count {   // occasionally compact memory\n            items.removeFirst(head); head = 0\n        }\n        return x\n    }\n}\n```\nFor BFS, a simpler approach often works: process level by level with arrays.\n```swift\nvar current = [start]\nwhile !current.isEmpty {\n    var next: [Node] = []\n    for node in current { /* push neighbors to next */ }\n    current = next\n}\n```\n\n### Heap / priority queue\n```swift\nstruct Heap<T> {\n    private var items: [T] = []\n    private let higherPriority: (T, T) -> Bool   // `<` = min-heap, `>` = max-heap\n\n    init(_ higherPriority: @escaping (T, T) -> Bool) { self.higherPriority = higherPriority }\n\n    var isEmpty: Bool { items.isEmpty }\n    var count: Int { items.count }\n    var peek: T? { items.first }\n\n    mutating func push(_ x: T) {\n        items.append(x)\n        var child = items.count - 1\n        while child > 0 {\n            let parent = (child - 1) / 2\n            guard higherPriority(items[child], items[parent]) else { break }\n            items.swapAt(child, parent)\n            child = parent\n        }\n    }\n\n    mutating func pop() -> T? {\n        guard !items.isEmpty else { return nil }\n        items.swapAt(0, items.count - 1)\n        let top = items.removeLast()\n        var parent = 0\n        while true {\n            let left = 2 * parent + 1, right = left + 1\n            var best = parent\n            if left < items.count && higherPriority(items[left], items[best]) { best = left }\n            if right < items.count && higherPriority(items[right], items[best]) { best = right }\n            if best == parent { break }\n            items.swapAt(parent, best)\n            parent = best\n        }\n        return top\n    }\n}\n\nvar minHeap = Heap<Int>(<)\nvar maxHeap = Heap<Int>(>)\nvar byDistance = Heap<(dist: Int, node: Int)> { $0.dist < $1.dist }   // Dijkstra\n```\n\n### Deque (for sliding window maximum)\nA monotonic deque can be an array + head index (as in `Queue`) where you also `removeLast()` from the back.\n```swift\nvar dq = [Int]()   // stores indices\nvar head = 0\n// push back:  while dq.count > head && nums[dq.last!] <= x { dq.removeLast() }; dq.append(i)\n// pop front:  if dq[head] <= i - k { head += 1 }\n// front:      dq[head]\n```\n\n### Union-Find (disjoint set)\n```swift\nstruct UnionFind {\n    private var parent: [Int]\n    private var rank: [Int]\n    private(set) var components: Int\n\n    init(_ n: Int) {\n        parent = Array(0..<n)\n        rank = Array(repeating: 0, count: n)\n        components = n\n    }\n\n    mutating func find(_ x: Int) -> Int {\n        if parent[x] != x { parent[x] = find(parent[x]) }   // path compression\n        return parent[x]\n    }\n\n    @discardableResult\n    mutating func union(_ a: Int, _ b: Int) -> Bool {\n        let ra = find(a), rb = find(b)\n        if ra == rb { return false }            // already connected → a cycle\n        if rank[ra] < rank[rb] { parent[ra] = rb }\n        else if rank[ra] > rank[rb] { parent[rb] = ra }\n        else { parent[rb] = ra; rank[ra] += 1 }\n        components -= 1\n        return true\n    }\n}\n```\n\n### Trie\n```swift\nfinal class TrieNode {\n    var children: [Character: TrieNode] = [:]\n    var isEnd = false\n}\n\nfinal class Trie {\n    private let root = TrieNode()\n\n    func insert(_ word: String) {\n        var node = root\n        for c in word {\n            if node.children[c] == nil { node.children[c] = TrieNode() }\n            node = node.children[c]!\n        }\n        node.isEnd = true\n    }\n\n    func search(_ word: String) -> Bool { find(word)?.isEnd ?? false }\n    func startsWith(_ prefix: String) -> Bool { find(prefix) != nil }\n\n    private func find(_ s: String) -> TrieNode? {\n        var node = root\n        for c in s {\n            guard let next = node.children[c] else { return nil }\n            node = next\n        }\n        return node\n    }\n}\n```\n\n---\n\n## 6. LeetCode's node classes in Swift\n\n```swift\npublic class ListNode {\n    public var val: Int\n    public var next: ListNode?\n    public init(_ val: Int) { self.val = val; self.next = nil }\n}\n\npublic class TreeNode {\n    public var val: Int\n    public var left: TreeNode?\n    public var right: TreeNode?\n    public init(_ val: Int) { self.val = val; self.left = nil; self.right = nil }\n}\n\n// Dummy head trick for linked lists\nlet dummy = ListNode(0)\nvar tail = dummy\n// ... tail.next = node; tail = node\nreturn dummy.next\n\n// Compare node identity (not value)\nif slow === fast { }\n// Use a class as a dictionary key (e.g. copy list with random pointer)\nvar map = [ObjectIdentifier: ListNode]()\nmap[ObjectIdentifier(node)] = copy\n```\n\n---\n\n## 7. Recursion and closures in Swift\n\n```swift\nfunc solve(_ nums: [Int]) -> [[Int]] {\n    var result: [[Int]] = []\n    var path: [Int] = []\n\n    func backtrack(_ start: Int) {          // nested function captures result/path\n        result.append(path)\n        for i in start..<nums.count {\n            path.append(nums[i])\n            backtrack(i + 1)\n            path.removeLast()\n        }\n    }\n\n    backtrack(0)\n    return result\n}\n\n// Memoization\nvar memo = [Int: Int]()\nfunc dp(_ i: Int) -> Int {\n    if let cached = memo[i] { return cached }\n    let ans = /* ... */ 0\n    memo[i] = ans\n    return ans\n}\n// For 2 parameters, an array is faster than a dictionary:\nvar memo2 = Array(repeating: Array(repeating: -1, count: m), count: n)\n```\n\n`inout` parameters and nested functions are fine in interviews. Say \"I'm using a nested function so it can share state with the outer scope.\"\n\n---\n\n## 8. Sorting with custom rules\n\n```swift\nintervals.sort { $0[0] < $1[0] }\npeople.sort { ($0.age, $0.name) < ($1.age, $1.name) }   // tuple comparison (up to 6 elements)\nwords.sort { $0.count != $1.count ? $0.count > $1.count : $0 < $1 }  // by length desc, then alphabetical\n```\n\n---\n\n## 9. Swift performance tips for judges\n- Use `Array(s.utf8)` instead of `Array(s)` when the input is ASCII (much faster)\n- Prefer arrays over dictionaries when keys are small integers\n- Avoid creating `String`s inside hot loops\n- Avoid `removeFirst()`, `insert(at: 0)` and `contains` on arrays inside loops\n- Reserve capacity for large arrays: `arr.reserveCapacity(n)`\n- Deep recursion (e.g. 10⁵ levels on a skewed tree or long linked list) can overflow the stack; mention an iterative version if asked\n\n---\n\n## 10. Big-O of common Swift operations\n\n| Operation | Complexity |\n|---|---|\n| `Array` index access, `append`, `removeLast`, `count` | O(1) (append amortized) |\n| `Array` `insert(at:)`, `remove(at:)`, `removeFirst`, `contains`, `firstIndex` | O(n) |\n| `sort()` / `sorted()` | O(n log n) |\n| `Dictionary` / `Set` insert, lookup, remove | O(1) average |\n| `String.count`, `String` index offset | O(n) |\n| `Array(string)` | O(n) |\n| `Heap` push/pop (above) | O(log n) |\n| Union-Find `find`/`union` | ~O(1) amortized (inverse Ackermann) |\n"
+  },
+  {
+   "id": "pattern-templates",
+   "title": "Pattern Recognition & Templates",
+   "md": "# Pattern Recognition and Swift Templates\n\n## 1. Constraints → expected complexity\n\nRead the constraints **first**. They tell you which algorithm the interviewer expects.\n\n| Input size n | Acceptable complexity | Typical approach |\n|---|---|---|\n| n ≤ 10 | O(n!) | Permutations, brute force |\n| n ≤ 20 | O(2ⁿ) | Backtracking, bitmask |\n| n ≤ 500 | O(n³) | Triple loops, interval DP, Floyd–Warshall |\n| n ≤ 5,000 | O(n²) | Double loops, 2D DP |\n| n ≤ 10⁵–10⁶ | O(n log n) or O(n) | Sorting, heap, binary search, two pointers, sliding window, hashing |\n| n ≥ 10⁹ (value ranges) | O(log n) or O(1) | Binary search on answer, math |\n\n## 2. Keyword → pattern cheat sheet\n\n| If the problem says... | Think of |\n|---|---|\n| Sorted array, find pair/target | Two pointers, binary search |\n| Contiguous subarray/substring, longest/shortest with a condition | Sliding window |\n| Subarray sum equals K (negatives allowed) | Prefix sum + hashmap |\n| \"Find minimum X such that condition holds\" / \"maximize the minimum\" | Binary search on the answer |\n| Top K, K-th largest, K closest, merge K sorted | Heap |\n| Next greater/smaller element, histogram, span | Monotonic stack |\n| Matching brackets, undo, nested structure, expression evaluation | Stack |\n| Cycle in linked list, middle of list | Fast and slow pointers |\n| All combinations / subsets / permutations / \"generate all\" | Backtracking |\n| Tree problems | DFS (recursion) for depth/paths; BFS for levels |\n| Grid with islands/regions, connected components | DFS/BFS or Union-Find |\n| Shortest path, unweighted | BFS |\n| Shortest path, weighted non-negative | Dijkstra |\n| Dependencies, ordering, prerequisites | Topological sort |\n| Connectivity with dynamic merges, \"redundant edge\" | Union-Find |\n| Prefix search, autocomplete, word dictionary | Trie |\n| Count ways / min cost / max profit with choices, overlapping subproblems | Dynamic programming |\n| Two strings compared (LCS, edit distance) | 2D DP |\n| Intervals, meetings, overlap | Sort by start (or end), sweep |\n| Local best choice provably gives global best | Greedy |\n| \"Each element appears twice except one\", subsets via bits | Bit manipulation |\n| Design a data structure with O(1) ops | HashMap + doubly linked list / array |\n\n---\n\n## 3. Templates in Swift\n\n### 3.1 Two pointers (opposite ends)\n```swift\nvar l = 0, r = nums.count - 1\nwhile l < r {\n    let sum = nums[l] + nums[r]\n    if sum == target { return [l, r] }\n    else if sum < target { l += 1 }\n    else { r -= 1 }\n}\n```\n\n### 3.2 Sliding window (variable size)\n```swift\nvar count = [Character: Int]()\nvar left = 0, best = 0\nfor right in 0..<chars.count {\n    count[chars[right], default: 0] += 1             // 1. expand\n    while /* window is invalid */ count[chars[right]]! > 1 {\n        count[chars[left]]! -= 1                     // 2. shrink until valid\n        left += 1\n    }\n    best = max(best, right - left + 1)               // 3. update answer\n}\n```\n\n### 3.3 Prefix sum + hashmap\n```swift\nvar seen = [0: 1]          // prefix sum 0 seen once\nvar prefix = 0, result = 0\nfor x in nums {\n    prefix += x\n    result += seen[prefix - k, default: 0]\n    seen[prefix, default: 0] += 1\n}\n```\n\n### 3.4 Binary search: first index where condition is true (lower bound)\n```swift\nvar lo = 0, hi = nums.count          // search space [lo, hi)\nwhile lo < hi {\n    let mid = lo + (hi - lo) / 2\n    if nums[mid] >= target { hi = mid } else { lo = mid + 1 }\n}\nreturn lo                            // first index with nums[i] >= target (may be nums.count)\n```\n\n### 3.5 Binary search on the answer\n```swift\nfunc canFinish(_ speed: Int) -> Bool { /* greedy check */ true }\nvar lo = 1, hi = piles.max()!\nwhile lo < hi {\n    let mid = lo + (hi - lo) / 2\n    if canFinish(mid) { hi = mid } else { lo = mid + 1 }   // find the minimum feasible value\n}\nreturn lo\n```\n\n### 3.6 Monotonic stack (next greater element)\n```swift\nvar result = [Int](repeating: -1, count: nums.count)\nvar stack = [Int]()                   // indices; values are decreasing\nfor i in 0..<nums.count {\n    while let top = stack.last, nums[top] < nums[i] {\n        result[top] = nums[i]\n        stack.removeLast()\n    }\n    stack.append(i)\n}\n```\n\n### 3.7 Fast and slow pointers\n```swift\nvar slow = head, fast = head\nwhile fast != nil && fast?.next != nil {\n    slow = slow?.next\n    fast = fast?.next?.next\n    if slow === fast { return true }   // cycle\n}\n// when the loop ends without a cycle, slow is the middle\n```\n\n### 3.8 Reverse a linked list\n```swift\nvar prev: ListNode? = nil, curr = head\nwhile let node = curr {\n    let next = node.next\n    node.next = prev\n    prev = node\n    curr = next\n}\nreturn prev\n```\n\n### 3.9 Backtracking\n```swift\nvar result = [[Int]]()\nvar path = [Int]()\nfunc backtrack(_ start: Int) {\n    if /* goal reached */ path.count == k { result.append(path); return }\n    for i in start..<nums.count {\n        if i > start && nums[i] == nums[i - 1] { continue }   // skip duplicates (sorted input)\n        path.append(nums[i])                                  // choose\n        backtrack(i + 1)                                      // explore (i for reuse allowed)\n        path.removeLast()                                     // un-choose\n    }\n}\n```\n\n### 3.10 Tree DFS returning a value (height / diameter style)\n```swift\nvar best = 0\nfunc height(_ node: TreeNode?) -> Int {\n    guard let node else { return 0 }\n    let l = height(node.left), r = height(node.right)\n    best = max(best, l + r)          // answer through this node\n    return 1 + max(l, r)             // value returned to parent\n}\n```\n\n### 3.11 Tree BFS (level order)\n```swift\nvar result = [[Int]]()\nvar level = [TreeNode]()\nif let root { level = [root] }\nwhile !level.isEmpty {\n    result.append(level.map { $0.val })\n    level = level.flatMap { [$0.left, $0.right].compactMap { $0 } }\n}\n```\n\n### 3.12 Grid DFS (islands)\n```swift\nlet dirs = [(1, 0), (-1, 0), (0, 1), (0, -1)]\nfunc dfs(_ r: Int, _ c: Int) {\n    guard r >= 0, r < rows, c >= 0, c < cols, grid[r][c] == \"1\" else { return }\n    grid[r][c] = \"0\"                   // mark visited\n    for (dr, dc) in dirs { dfs(r + dr, c + dc) }\n}\n```\n\n### 3.13 Grid BFS (shortest path / multi-source)\n```swift\nvar queue = [(Int, Int)]()             // add all sources first for multi-source BFS\nvar head = 0, steps = 0\nwhile head < queue.count {\n    let levelEnd = queue.count\n    while head < levelEnd {\n        let (r, c) = queue[head]; head += 1\n        for (dr, dc) in dirs {\n            let nr = r + dr, nc = c + dc\n            guard nr >= 0, nr < rows, nc >= 0, nc < cols, !visited[nr][nc] else { continue }\n            visited[nr][nc] = true\n            queue.append((nr, nc))\n        }\n    }\n    steps += 1\n}\n```\n\n### 3.14 Topological sort (Kahn's algorithm)\n```swift\nvar graph = [[Int]](repeating: [], count: n)\nvar indegree = [Int](repeating: 0, count: n)\nfor e in edges { graph[e[1]].append(e[0]); indegree[e[0]] += 1 }   // e[1] → e[0]\nvar queue = (0..<n).filter { indegree[$0] == 0 }\nvar head = 0\nvar order = [Int]()\nwhile head < queue.count {\n    let node = queue[head]; head += 1\n    order.append(node)\n    for next in graph[node] {\n        indegree[next] -= 1\n        if indegree[next] == 0 { queue.append(next) }\n    }\n}\nreturn order.count == n ? order : []   // fewer than n → cycle\n```\n\n### 3.15 Dijkstra\n```swift\nvar dist = [Int](repeating: Int.max, count: n)\ndist[src] = 0\nvar heap = Heap<(Int, Int)> { $0.0 < $1.0 }    // (distance, node)\nheap.push((0, src))\nwhile let (d, node) = heap.pop() {\n    if d > dist[node] { continue }             // stale entry\n    for (next, w) in adj[node] where d + w < dist[next] {\n        dist[next] = d + w\n        heap.push((dist[next], next))\n    }\n}\n```\n\n### 3.16 DP: top-down → bottom-up\n```swift\n// Top-down (memoization): easiest to write first\nvar memo = [Int: Int]()\nfunc dp(_ i: Int) -> Int {\n    if i >= n { return 0 }\n    if let m = memo[i] { return m }\n    let ans = max(nums[i] + dp(i + 2), dp(i + 1))    // house robber\n    memo[i] = ans\n    return ans\n}\n\n// Bottom-up (tabulation): same recurrence, filled in reverse\nvar table = [Int](repeating: 0, count: n + 2)\nfor i in stride(from: n - 1, through: 0, by: -1) {\n    table[i] = max(nums[i] + table[i + 2], table[i + 1])\n}\n// Then optimize space: keep only the last 2 values\n```\n\n**How to solve any DP problem:**\n1. Define the state: \"dp(i) = best answer for the suffix starting at i\"\n2. Write the recurrence (choices at state i)\n3. Base cases\n4. Order of computation (which states depend on which)\n5. Optimize space if only the previous row/values are needed\n\n### 3.17 Intervals (merge)\n```swift\nlet sorted = intervals.sorted { $0[0] < $1[0] }\nvar merged = [[Int]]()\nfor iv in sorted {\n    if let last = merged.last, iv[0] <= last[1] {\n        merged[merged.count - 1][1] = max(last[1], iv[1])\n    } else {\n        merged.append(iv)\n    }\n}\n```\n\n### 3.18 Bit tricks\n```swift\nx & 1                 // odd?\nx & (x - 1)           // drop lowest set bit (count bits, power of two check)\nx & -x                // lowest set bit\na ^ a == 0, a ^ 0 == a   // find the single number\nx.nonzeroBitCount     // popcount in Swift\n(mask >> i) & 1       // is bit i set\nmask | (1 << i)       // set bit i\n```\n"
+  },
+  {
+   "id": "platforms",
+   "title": "Platforms, Contests & Interview Day",
+   "md": "# Platforms, Contests, Mocks and Interview Day\n\n## 1. Platforms: what to use each one for\n\n| Platform | Link | Use it for | Priority |\n|---|---|---|---|\n| **LeetCode** | https://leetcode.com/problemset/ | Main practice. Every problem in sheets 04–06 | ⭐⭐⭐ |\n| **NeetCode** | https://neetcode.io/roadmap · https://neetcode.io/practice | Pattern roadmap + the best video explanations; free versions of 🔒 problems | ⭐⭐⭐ |\n| **LeetCode study plans** | https://leetcode.com/studyplan/leetcode-75/ · https://leetcode.com/studyplan/top-interview-150/ | Second pass after the sheets (many overlap; skip ones you've done) | ⭐⭐ |\n| **Grind 75** (Tech Interview Handbook) | https://www.techinterviewhandbook.org/grind75/ | Week-by-week list if you get an interview call in < 8 weeks | ⭐⭐ |\n| **Tech Interview Handbook** | https://www.techinterviewhandbook.org/ | Interview tips, behavioral prep, negotiation | ⭐⭐ |\n| **Striver's A2Z DSA sheet** (takeUforward) | https://takeuforward.org/ | Very detailed concept videos (Hindi/English) for topics you find hard; popular for Indian product-company interviews | ⭐⭐ |\n| **GeeksforGeeks** | https://www.geeksforgeeks.org/ · https://www.geeksforgeeks.org/problem-of-the-day | Concept articles; company-wise question lists; online assessments often look like GfG problems | ⭐⭐ |\n| **HackerRank** | https://www.hackerrank.com/interview/interview-preparation-kit | Many companies use HackerRank for **online assessments**. Practice the input/output format and the editor | ⭐⭐ |\n| **VisuAlgo** | https://visualgo.net/ | Animations of sorting, trees, graphs, heaps | ⭐ |\n| **Big-O Cheat Sheet** | https://www.bigocheatsheet.com/ | Quick complexity reference | ⭐ |\n| **Codeforces** (optional) | https://codeforces.com/ | Competitive programming; only if you enjoy contests | Optional |\n\n**Rule:** LeetCode + NeetCode are your main platforms. Use the others for specific needs only. Don't jump between sheets.\n\n### HackerRank online-assessment practice (do before applying)\nMany OAs read input from stdin. Practice reading input in Swift:\n```swift\nlet n = Int(readLine()!)!\nlet nums = readLine()!.split(separator: \" \").map { Int($0)! }\n```\nComplete at least these Interview Prep Kit sections once: Warm-up, Arrays, Dictionaries and Hashmaps, Sorting, String Manipulation, Greedy, Search. Check which languages the OA allows; if Swift isn't available, be ready in a second language (Python is the easiest to pick up for DSA).\n\n---\n\n## 2. Contest plan (from week 9)\n\n| Contest | When | Why |\n|---|---|---|\n| **LeetCode Weekly Contest** | Sunday (check the time shown on the contest page in your time zone) | 4 problems in 90 min; builds speed under pressure |\n| **LeetCode Biweekly Contest** | Every other Saturday | Extra practice |\n| GfG Weekly Contest (optional) | Weekly | OA-style practice |\n\n**How to do contests:**\n1. Try Q1 and Q2 (easy/medium). Q3 is a stretch goal; Q4 is usually hard.\n2. After the contest, **upsolve**: solve every problem you didn't finish, using the editorial if needed.\n3. Don't worry about rating early. Contest skill improves faster once your patterns are solid.\n\n---\n\n## 3. Mock interview plan\n\n| Phase | Mocks per week | Format |\n|---|---|---|\n| Weeks 1–8 | 0 (record yourself solving 2 problems aloud per week) | Self |\n| Weeks 9–16 | 1 | Peer mock (Pramp or a friend), 45 min |\n| Weeks 17–22 | 1–2 | Peer mocks; one under strict time |\n| Weeks 23–24 | 3 | Mix of peers and paid mocks if possible (interviewing.io etc.) |\n\n**Free mock options:** Pramp (https://www.pramp.com/), friends/colleagues preparing too, or recording yourself with a timer.\n\n**Self-scoring after each mock (1–4):**\n- Understanding and clarifying questions\n- Approach and optimization\n- Code quality (Swift)\n- Testing / dry-run\n- Communication\n- Time management\n\n---\n\n## 4. Interview-day strategy (45-minute coding round)\n\n| Minutes | Do this |\n|---|---|\n| 0–5 | Listen. Repeat the problem in your own words. Ask about input size, duplicates, negatives, empty input, return format |\n| 5–8 | Work through 1–2 examples by hand, including an edge case |\n| 8–12 | Explain the brute force and its complexity in one sentence. Then the better approach, with reasons. **Get agreement before coding** |\n| 12–30 | Code cleanly while explaining. Use helper functions. Good names |\n| 30–37 | Dry-run on an example. Fix bugs calmly. Test edge cases |\n| 37–40 | State the final time and space complexity. Mention trade-offs or possible improvements |\n| 40–45 | Follow-up questions; ask your own question about the team |\n\n**Phrases that help:**\n- \"Let me start with a brute-force approach to make sure I understand, then optimize.\"\n- \"The constraint n ≤ 10⁵ suggests an O(n log n) or O(n) solution.\"\n- \"I'm going to use a dictionary here, which trades O(n) space for O(1) lookups.\"\n- \"Let me trace through this with the example to check the indices.\"\n\n**If you're stuck:**\n1. Say what you're thinking; interviewers give hints to people who talk.\n2. Try a smaller example by hand and look for a pattern.\n3. Go through the pattern list: sort? hash map? two pointers? heap? BFS? DP?\n4. Take the hint gracefully and build on it. Using hints well is a positive signal.\n\n**Swift-specific tips in interviews:**\n- Say early: \"I'll convert the string to an array of characters for O(1) indexing.\"\n- If you need a heap: \"Swift has no built-in priority queue; I'll write a small one\" (or ask if you can assume one exists; many interviewers allow it)\n- Prefer readability over clever one-liners\n\n---\n\n## 5. Progress tracker template\n\nCreate a spreadsheet (Numbers / Google Sheets) or a Markdown table with these columns:\n\n| Date | # | Problem | Pattern | Diff | Time taken | Solved alone? | Key trick | Mistake | Re-solve dates (D3 / D10 / D30) |\n|---|---|---|---|---|---|---|---|---|---|\n| 2026-12-01 | 560 | Subarray Sum Equals K | Prefix sum | M | 28 min | No (🔁) | count[prefix − k], seed [0:1] | Tried sliding window | 12-04 / 12-11 / 12-31 |\n\n**Weekly review (Sunday):**\n- Problems solved this week: __ (alone: __, with help: __)\n- Average time for mediums: __ min\n- Weakest pattern this week: __ → add 3 extra problems next week\n- Re-solves done: __ / __ planned\n\n---\n\n## 6. Company-specific preparation (2–3 weeks before interviews)\n\n1. Find the company's recent questions: LeetCode Discuss (search \"<company> interview\"), Glassdoor, AmbitionBox (India), GfG company articles.\n2. LeetCode Premium's company tags are useful **for one month** before a big interview; you don't need them earlier.\n3. For iOS roles, expect these more often: LRU cache, arrays/strings, hash maps, trees, BFS on grids, intervals, simple DP, and Swift design tasks (thread-safe cache, debouncer).\n4. Big tech: graphs, DP and harder mediums are common. Mid-size and startups: mostly easy/medium + machine coding.\n\n---\n\n## 7. Final checklist before you apply\n- [ ] All ⭐ problems solved at least once alone (~160)\n- [ ] All ⭐ problems marked 🔁 re-solved from blank\n- [ ] Can write from memory: binary search, BFS, DFS, topological sort, Dijkstra, union-find, heap, trie, backtracking, LRU cache\n- [ ] 6+ mock interviews done with self-scores\n- [ ] 4+ LeetCode contests done\n- [ ] HackerRank Interview Prep Kit core sections done (for online assessments)\n- [ ] Medium problems in ≤ 30 minutes, about 70% of the time\n- [ ] `dsa-notes.md` revision sheet ready\n"
+  }
+ ]
+}
