@@ -150,7 +150,7 @@ export default function TopicScreen() {
     <>
       <Stack.Screen options={{ title: topic.title }} />
       <FlatList
-        style={{ backgroundColor: c.background }}
+        style={{ flex: 1, backgroundColor: c.background }}
         contentContainerStyle={{ padding: 16, paddingBottom: 40 }}
         data={problems}
         keyExtractor={(p) => p.slug}

@@ -16,12 +16,15 @@ export default function TabLayout() {
   const c = useColors();
   return (
     <Tabs
+      detachInactiveScreens={false}
       screenOptions={{
+        lazy: false,
         tabBarActiveTintColor: c.primary,
         tabBarInactiveTintColor: c.textMuted,
         tabBarStyle: { backgroundColor: c.card, borderTopColor: c.border },
         headerStyle: { backgroundColor: c.card },
         headerTintColor: c.text,
+        headerShadowVisible: false,
         sceneStyle: { backgroundColor: c.background },
       }}>
       {TABS.map((t) => (

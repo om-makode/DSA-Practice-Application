@@ -6,6 +6,7 @@
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "dsatracker",
+    "backgroundColor": "#0D0E11",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon",
